@@ -1,5 +1,5 @@
 Welcome to the UniDec wiki!
-This is under construction and more will be added in time. 
+This is under construction and more will be added in time. Feel free to contribute.
 
 Check out our pages on:
 *  [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features)
