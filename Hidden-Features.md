@@ -1,5 +1,9 @@
 UniDec has several "hidden" features that I've added in over the years to make life easier. Some of these you may have already discovered, but I wanted to start listing them here as I remembered them.
 
+**Fixing the Mass Range**
+
+UniDec is will automatically remove zeros from the end of the deconvolved mass distribution to save time and make the plots easier to read. Thus, the maximum and minimum mass will always be within the set mass range but may vary depending on the parameters. If you want to fix the mass range, simply _add a negative sign before the values in the mass range box_. Setting the parameters to "-1000" and "-100000" will ensure that you have an x-axis that is exactly 1000 to 100000. This is helpful for comparing plots and preparing nice figures.
+
 **Copy Plots to Clipboard**
 
 Starting in Version 3.3, clicking on any plot and hitting _ctrl+C_ on the keyboard will copy an image of the plot to the clipboard so you can paste it into other presentation or word processing programs.
