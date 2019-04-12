@@ -2,7 +2,7 @@ UniDec has several "hidden" features that I've added in over the years to make l
 
 **Fixing the Mass Range**
 
-UniDec is will automatically remove zeros from the end of the deconvolved mass distribution to save time and make the plots easier to read. Thus, the maximum and minimum mass will always be within the set mass range but may vary depending on the parameters. If you want to fix the mass range, simply _add a negative sign before the values in the mass range box_. Setting the parameters to "-1000" and "-100000" will ensure that you have an x-axis that is exactly 1000 to 100000. This is helpful for comparing plots and preparing nice figures.
+UniDec will automatically remove zeros from the end of the deconvolved mass distribution to save time and make the plots easier to read. Thus, the maximum and minimum mass may vary depending on the parameters. If you want to fix the mass range, simply _add a negative sign before the values in the mass range box_. Setting the parameters to "-1000" and "-100000" will ensure that you have an x-axis that is exactly 1000 to 100000. This is helpful for comparing plots and preparing nice figures.
 
 **Copy Plots to Clipboard**
 
