@@ -4,3 +4,4 @@ Then, open MetaUniDec, and hit File > Automatic Chromatogram Parsing > Auto Impo
 
 You can then deconvolve it and extract peaks as you would in regular UniDec. Note: if you have over 100 spectra, it will default to only plotting 20 of them to speed things up. You can adjust these settings in the Additional Plotting Parameters tab.   
 
+After deconvolving several files, you can look at the extracted results from multiple files at once using UltraMeta.
