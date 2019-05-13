@@ -14,4 +14,10 @@ UniDec has an extensive ability to export figures through the File > Save Figure
 
 Also, you can use _alt + middle click_ to manually set the x-axis and _shift + middle click_ to manually set the y-axis. This is useful if you want to plot several figures with the same axes. 
 
-Finally, you can use _ctrl + middle click_ to adjust the plotting defaults. See [Matplotlib rcParams for options](https://matplotlib.org/api/matplotlib_configuration_api.html#matplotlib.RcParams).
+You can also use _ctrl + middle click_ to adjust the plotting defaults. See [Matplotlib rcParams for options](https://matplotlib.org/api/matplotlib_configuration_api.html#matplotlib.RcParams).
+
+Finally, space + middle click on 1D plots will label the most abundant peaks on each zoom.
+
+**Right Click on Plots**
+
+
