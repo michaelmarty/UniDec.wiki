@@ -19,5 +19,6 @@ You can also use _ctrl + middle click_ to adjust the plotting defaults. See [Mat
 Finally, space + middle click on 1D plots will label the most abundant peaks on each zoom.
 
 **Right Click on Mass Spectrum Plot**
+
 If you right click on the Mass Spectrum plot, it will enter that zoomed range as the new max and min m/z. 
 
