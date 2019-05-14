@@ -10,3 +10,6 @@ Use ctrl+W or Tools > Automatic Peak Width to have UniDec set the peak width for
 
 To manually set the peak width, use Tools > Peak Width Tool. Use the mouse to zoom in on a single peak. Select the peak shape function you want, and hit the "Fit Peak Shape" button. If you like the fit, hit "Ok" and the main window will update with this parameter. 
 
+**Getting Charge State Distributions**
+
+Under Analysis, select Label Average Charge State to get the average charge state for each peak. To get the charge state distribution width, select Analysis > Export Peak Parameters and Data. It will output a <file name>_peakparam.dat file to the <file name>_unidecfiles folder but also print the charge state distribution standard deviation to the terminal. It should also write <file name>_chargedata.dat and <file name>_chargedata_areas.dat, which are the peak heights and areas respectively for the various charge states of each peak (each peak is one line). You will need to reconstruct the charge states each column corresponds to, but these are simply a list from the lowest allowed charge state to the highest.
