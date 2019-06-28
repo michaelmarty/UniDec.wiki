@@ -1,3 +1,3 @@
-# What settings are best for low resolution spectra
+# What settings are best for low resolution spectra?
 
 Low resolution spectra with broad peaks can be challenging because there are inherent uncertainties in the charge state assignments. In other words, several charge states might fit similarly well. There are several things to play with to improve the deconvolution. Start with the low resolution native preset. Then try adjusting the "Suppress Artifacts" and "Smooth Nearby Points" quick controls. Be sure to try adjusting the Peak FWHM and shape. These three will hopefully solve the problem. You can also try adjusting the mass range, charge range, and manual assignments if necessary. 
