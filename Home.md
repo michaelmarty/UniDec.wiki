@@ -5,4 +5,4 @@ Check out our pages on:
 *  [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features)
 *  [Tips and Tricks](https://github.com/michaelmarty/UniDec/wiki/Tips-and-Tricks)
 *  [Using MetaUniDec for Chromatograms](https://github.com/michaelmarty/UniDec/wiki/Using-MetaUniDec-to-Analyze-Chromatograms) 
-* [Frequently Asked Questions] (https://github.com/michaelmarty/UniDec/wiki/Frequently-Asked-Questions)
+* [Frequently Asked Questions](https://github.com/michaelmarty/UniDec/wiki/Frequently-Asked-Questions)
