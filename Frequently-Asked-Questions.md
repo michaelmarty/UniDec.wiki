@@ -9,3 +9,9 @@ Except when the peak width is set to zero, UniDec assumes that there could be pe
 # When use "Smooth Nearby Points" are my peak shapes are becoming broader or shifting?
 
 Yes, smoothing nearby points will broaden the peaks somewhat. You can compensate by decreasing the peak width. There is a trade-off here between having a clean deconvolution (more smoothing) or having more accurate masses (no smoothing). The most accurate setting is with no point smoothing and the peak FWHM set to 0, but this can lead to artifacts. 
+
+# How do I print the peaks to a text file?
+
+UniDec already does this to some extent. Every text file is associated with a <file_name>_unidecfiles folder in the same directory. This folder has a number of files that you can explore. To find it quickly, select Advanced > Open Saved File Directory. This should open a folder where the output data is stored. If you open <file_name>_peaks.dat, it will have a list of peaks and intensities. 
+
+For more parameters, select Analysis > Export Peak Parameters and Data. This will create a file that ends in _peakparams.dat. The columns in this file correspond to: Mass; A poor guess of mass standard deviation; Average Charge State; Standard Deviation of Charge States; Peak Height; Peak Area; Mass Centroid; Mass FWHM; Mass Error as calculated from standard deviation between charge states.
