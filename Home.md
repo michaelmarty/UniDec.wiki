@@ -1,6 +1,8 @@
 Welcome to the UniDec wiki!
 This is under construction and more will be added in time. Feel free to contribute.
 
+Check out a video tutorial: [https://www.youtube.com/watch?v=e33JxgY6CJY](https://www.youtube.com/watch?v=e33JxgY6CJY)
+
 Check out our pages on:
 *  [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features)
 *  [Tips and Tricks](https://github.com/michaelmarty/UniDec/wiki/Tips-and-Tricks)
