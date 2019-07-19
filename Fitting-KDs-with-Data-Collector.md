@@ -1,4 +1,4 @@
-The Data Collector module was a precursor to MetaUniDec (which now has many of the same functions), but it is still useful for fitting KDs from native MS data. Here's how you do it:
+The Data Collector module was a precursor to MetaUniDec (which now has many of the same functions), but it is still useful for fitting KDs from native MS data and extracting a variety of other data. Here's how you do it:
 
 1. **Deconvolve Spectra With UniDec:** I recommend converting all of your data into text files first and saving the text files in the same folder. Then, deconvolve each of these files using UniDec. Make sure you are happy with the deconvolutions. You can use batch processing to quickly work through the files. 
 
