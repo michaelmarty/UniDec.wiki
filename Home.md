@@ -1,6 +1,8 @@
 Welcome to the UniDec wiki!
 This is under construction and more will be added in time. Feel free to contribute.
 
+Some info on file types, installation, licensing, change logs, and usage is on the readme: [https://github.com/michaelmarty/UniDec/](https://github.com/michaelmarty/UniDec/)
+
 Check out a video tutorial: [https://www.youtube.com/watch?v=e33JxgY6CJY](https://www.youtube.com/watch?v=e33JxgY6CJY)
 
 Check out our pages on:
