@@ -18,4 +18,6 @@ The Data Collector module was a precursor to MetaUniDec (which now has many of t
 
 9. **Get Error Bars:** After you are happy with the KD model and fits, gradually increase the number of bootstraps to determine the error of the fits. I would recommend starting with 10 before increasing to 100 and then 1000. This will slow things down, but it will provide the errors of the fits. Sometimes, you will get crazy outliers among the bootstraps that need to be removed by selecting "Remove Outliers".
 
+10. **Special Note:** With version 4.1, you can fit protein-protein oligomerization KD values in the absence of ligand. The one trick is that you need to set both the protein and ligand concentration to be the protein concentration (future versions will fix this). Then, simply set the x-values in the list to be *n* proteins and 0 ligands and set the max ligand number to 0. It should fit everything as protein oligomerization. 
+
 Hope that helps! It is actually a pretty powerful and general KD fitting module that can be fully scaled to n protein homo-oligomerization steps and m ligand binding steps. Feel free to look more at the UniFit.py source code to see how it works. The source code also allows stranger things like ligand oligomerization, but you need to script this to make it work. As always, let me know if you have any questions.  
