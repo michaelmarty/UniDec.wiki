@@ -7,6 +7,7 @@ Check out a video tutorial: [https://www.youtube.com/watch?v=e33JxgY6CJY](https:
 
 Check out our pages on:
 *  [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features)
+*  [Advanced Analysis Tools](https://github.com/michaelmarty/UniDec/wiki/Advanced-Features)
 *  [Tips and Tricks](https://github.com/michaelmarty/UniDec/wiki/Tips-and-Tricks)
 *  [Using MetaUniDec for Chromatograms](https://github.com/michaelmarty/UniDec/wiki/Using-MetaUniDec-to-Analyze-Chromatograms) 
 * [Frequently Asked Questions](https://github.com/michaelmarty/UniDec/wiki/Frequently-Asked-Questions)
