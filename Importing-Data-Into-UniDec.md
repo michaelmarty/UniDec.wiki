@@ -1,6 +1,6 @@
 There are a variety of ways to import data:
 1) The first and easiest way is to have your data already saved in the .mzml file format. You can simply click and drag these files directly into UniDec.
-2) Another way is to first save your data as a .txt file, which can then be opened directly in UniDec Depending on the software you are using, this may require and additional step. For example, if you are using:
+2) Another way is to first save your data as a .txt file, which can then be opened directly in UniDec. Depending on the software you are using, this may require and additional step. For example, if you are using:
 
      **Bruker’s Data Analysis software** - You must first export your spectrum as “simple x-y ASCII”. This file can then 
                                            be dragged and dropped into UniDec.
