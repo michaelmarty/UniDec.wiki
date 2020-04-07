@@ -9,6 +9,7 @@ For a beginner video tutorial, check out: [https://www.youtube.com/watch?v=e33Jx
 
 For more advanced tutorials check out our tutorial videos on:
 * [Importing Data into UniDec](https://www.youtube.com/watch?v=y6geXLm9CzI&feature=youtu.be)
+* [Intro to Data Processing](https://www.youtube.com/watch?v=Dp9eNR6sfmU&feature=youtu.be)
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
