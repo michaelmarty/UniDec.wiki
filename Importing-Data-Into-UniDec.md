@@ -1,3 +1,5 @@
+**Special Note**: For each of these methods except copy/pasting (#3), once the data has been opened in UniDec, it creates a <filename>_unidecfiles folder, which contains configuration settings, the raw data, and files for a range of other program outputs, including the deconvolved mass spectrum and peaks. You can easily reopen the file and pick up where you left off because these are autosaved while you process data. 
+
 There are a variety of ways to import data:
 
 1) Perhaps the easiest way is to have your data already saved in the **.mzml** file format. You can simply drag and drop these files directly into UniDec. You can also use the Open File button or menu item (Ctrl + O) to open the file. Note: [Proteowizard](http://proteowizard.sourceforge.net/) provides a good way to convert most data to mzML.
@@ -17,4 +19,3 @@ There are a variety of ways to import data:
 
 5) If you wish to load Waters files natively, you will need to download the correct libraries from the Waters website by logging in at: [Interface.Waters.com](Interface.Waters.com). Once there, click the MassLynx icon, go to the Developers Area, and then SDKS. Find version 4.5 and save it. Open the file and then the x64 folder. Copy the two “.dll” files in this folder and paste into the UniDec directory. You can now open Waters files directly in UniDec.
 
-**Special Note**: For each of these methods except copy/pasting (#3), once the data has been processed in UniDec, it creates a <filename>_unidecfiles folder, which contains configuration settings, the raw data, and text files for a range of other program outputs, including the deconvolved mass spectrum and peaks. The same folder and files are also created when opening mzML files or directly opening raw data formats. You can easily reopen the file and pick up where you left off. 
