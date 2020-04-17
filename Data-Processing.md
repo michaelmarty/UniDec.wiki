@@ -2,7 +2,7 @@
 
 This section will cover the data processing features in UniDec.
 
-## Setting the m/z range
+## Setting the _m/z_ Range
 
 The _m/z_ range can be set in multiple ways. The first is to manually enter a minimum and maximum in the top right corner of the user interface. After entering a minimum and maximum in the boxes labeled min and max, click the process data button. This will narrow the range of the mass spectrum to the minimum and maximum that have been set. The other option is to hold down the left click and drag across the mass spectrum. This will zoom into the mass spectrum. You can then right click to save the new minimum and maximum in _m/z_ range. When you right click on the spectrum, it will automatically process the data, so there is no need to press the process data button. Clicking the full button (Version 4.2.1 and later) in the top right will completely zoom out of the mass spectrum. 
 
@@ -10,7 +10,7 @@ The _m/z_ range can be set in multiple ways. The first is to manually enter a mi
 
 Once the data has been processed, by either clicking the data process button or right-clicking on the spectrum, UniDec creates a file with the processed mass spectrum. If you open the folder that originally had the data, you will see a new folder called <filename>_unidecfiles. There are three files in the folder, an input, config, and raw data file. Opening the input file will give the x and y coordinates of the processed spectrum. You can use this file for plotting in other programs. The raw data file is a copy of the raw data in UniDec. The config file contains the parameters that were set in UniDec for the processing of the data. The config file can be opened (File > Load External Config File or drag and drop) in UniDec for other data to ensure each spectrum goes through the same data processing. 
 
-## Background Subtraction option
+## Background Subtraction Option
 
 Under the standard data processing options, we can use the check box to turn on background subtraction. Remember that you need to click the Process Data button after turning on background subtraction to save the new parameters for processing the data. The background subtraction check box turns on a curved background with a setting of 100, which can be adjusted further in the Advanced Data Processing tab.
 
@@ -32,7 +32,7 @@ Subtract line averages the first and last _n_ data points of the spectrum and cr
 
 Subtract curved creates a smooth baseline based on local minima throughout the spectrum. The number in the box specifies how many points will be included in generating each local minimum across the baseline of the spectrum. Using a smaller value will generate lots of local minima from only a few data points, resulting in a rougher baseline that closely matches the spectrum. Using a larger number will generate only a few local minima from many data points, resulting in a smoother baseline for subtraction. In other words, a smaller number will give a more dramatic baseline subtraction, and a larger number will give a less dramatic baseline subtraction. For example, using a value of 10 will have a more dramatic baseline subtraction then a value of 100. The default value of 100 works well in many cases, but the value is adjustable whether you want more or less baseline subtraction. For more information, see Figure S-1 in [Morgner and Robinson]( http://dx.doi.org/10.1021/ac300056a).
 
-## Intensity threshold 
+## Intensity Threshold 
 
 Intensity thresholding is useful for removing lower intensity data points such as noise. Normally, UniDec normalizes the data so that the maximum intensity is 1. If the threshold is set to 0.1, any data point that has a relative intensity that is less than 10% of the highest abundant peak will be subtracted from the spectrum. However, the normalization option can be turned off in UniDec, in which case the threshold will need to be adjusted to reflect the absolute signal intensity. Note: turning on Publication Mode of plotting will show everything normalized to 100%, but the spectrum will still be normalized to 1, not 100. 
 
@@ -51,7 +51,7 @@ Setting the ToF acceleration voltage can help correct for the detector efficienc
 
 Data reduction removes lower intensity data points, similarly to the intensity threshold parameter (see above for more information). However, data reduction does not use relative intensity. Instead, data reduction sorts the data from most intense to least intense and removes a lower fixed percentage, which we control by changing the value in the box. When 10% data reduction is used, UniDec is removing the least abundant 10% of all the data points. Therefore, processing the data with 10% data reduction is very different than setting a 10% intensity threshold. When choosing which to use, think about whether you want to specify a fixed intensity, which is intensity threshold, or a fixed percentage of the data to remove, which is data reduction. Note: Data reduction is commonly used for high-resolution Fourier-transform ion cyclotron resonance (FTICR) mass spectra. 
 
-## Normalization option
+## Normalization Option
 
 Beneath the Data reduction parameter, we see the normalization check box to normalize the data. By default, UniDec normalizes the data to 1 or 100% relative intensity on the y axis. Normalization can be turned off by leaving the check box empty, which will leave the y axis in absolute signal intensity. This is useful to compare absolute intensities between different mass spectra.
 
