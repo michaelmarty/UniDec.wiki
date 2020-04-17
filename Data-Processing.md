@@ -44,9 +44,8 @@ The adduct mass is set by default to the mass of hydrogen because in positive io
 
 Setting the ToF acceleration voltage can help correct for the detector efficiency between big ions and small ions in ToF mass spectra. See: Fraser, G. W. [The ion detection efficiency of microchannel plates (MCPs)](http://dx.doi.org/10.1016/S1387-3806(01)00553-X). International Journal of Mass Spectrometry 2002, 215, 13-30. The specific form of the function is:
 
-`eff = (1 - np.exp(-1620 * (va / data[:, 0]) ** 1.75))
-
-data[:, 1] = data[:, 1] / eff`
+    eff = (1 - np.exp(-1620 * (va / data[:, 0]) ** 1.75))
+    data[:, 1] = data[:, 1] / eff
 
 ## Data Reduction 
 
