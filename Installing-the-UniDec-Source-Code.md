@@ -8,13 +8,13 @@ I will walk through source code installation with Windows, because that is what 
 
 ## Install Python 3
 
-Download the Python installer from this website: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/). I'd recommend getting the latest stable release of Python 3. The key is to download the **Windows x86-64 executable installer**.
+Download the Python installer from this website: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/). I'd recommend getting the latest stable release of Python 3. The key is to download the **Windows x86-64 executable installer**. This is the **64-bit version** of Python.
 
 As soon as you launch the installer, **check the button for "Add Python to PATH"**. This will make it easier to install the required libraries by command line.
 
 Then, click **Customize Installation**. The optional features should stay the same; just make sure pip is checked. Under advanced options, I recommend checking "Install for all users", "Add Python to environment variables", "Precompile standard library". I also recommend installing it to a folder outside the default AppData folder. I usually install mine to C:\Python38 (or whatever the version number is, such as 37 or 36). Click install and follow along.
 
-## Install the supporting libraries
+## Checking for pip.exe
 
 Now that Python is installed, you need to install the libraries that UniDec needs to run on. First, you need to find the pip.exe file. It should be in C:\Python38\Scripts. The easiest thing is to access this through the command line. 
 
@@ -24,4 +24,19 @@ If you hit the windows key and type cmd.exe, it will bring up a command prompt. 
 
 It should show something like "C:\Python38\Scripts". If it can't find it, hit the windows key and type "Edit the System Environment Variables". It will open the System Properties window under the advanced tab. You will then want to click "Environment Variables". Under System Variables, edit the Path variable. Add both the C:\Python38 and the C:\Python38\Scripts folders to the Path. Hit ok and ok to close both windows.
 
-Now, relaunch the cmd.exe. You will need to relaunch the cmd to update the path. If it doesn't work, close out and reopen it again. Try the `where pip` command again. 
+Now, relaunch the cmd.exe. You will need to relaunch the cmd to update the path. If it doesn't work, close out and reopen it again. Try the `where pip` command again. It should now see pip.exe in the Scripts folder.
+
+## Installing NumPy and SciPy
+
+The first step is to install NumPy. You could just install it with the command `pip install numpy`, but we want to install the fast version of numpy that is built with the Intel Math Kernel Library (mkl). 
+
+Visit this website to grab the latest numpy+mkl binary: [https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy). Importantly, you want to get the latest version, but it has to match your Python version. For example, if you have Python 3.8, you will need to download numpy‑1.18.2+mkl‑cp38‑cp38‑win_amd64.whl. The cp38 tells you it is Python 3.8. The win_amd64 tells you it is the 64-bit, and not the 32-bit. Because we installed the 64-bit version (see above), we need to match that. 
+
+Download the numpy .whl file to somewhere convenient. I usually save it to the Downloads folder.  Then, using the command line, navigate to the Downloads folder (or wherever you save it). For those who haven't used the command line, you use the command `cd` to change the directory. The command line defaults to the user folder, so you can just type `cd Downloads` to change the directory to that folder. If you type `dir`, it will list all the files and folders in the Downloads folder. You should see your numpy whl file here.
+
+Now type: `pip install numpy‑1.18.2+mkl‑cp38‑cp38‑win_amd64.whl` or whatever your correct version is. You can also use the tab key to autocomplete the file name after you've typed part of it, which helps in avoiding mistakes typing the whole thing out. Hit enter, and it will install numpy.
+
+After installing numpy (not before!), it is time to install scipy with a very similar process. Go to [https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy) and grab the latest scipy version that matches the Python version (cp38) and is 64 bit (amd64). Repeat the process of downloading it and typing `pip install scipy‑1.4.1‑cp38‑cp38‑win_amd64.whl`.
+
+Now that you have installed numpy and scipy, you can install the remaining libraries from the command line and don't need to download any other files. 
+
