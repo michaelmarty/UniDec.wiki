@@ -2,6 +2,8 @@
 
 Many people are happy with just running UniDec as a compiled software package with fixed features. However, you may want to modify some of the settings, build onto it, or develop new workflows with the UniDec code. For example, you can script your UniDec deconvolution with Python scripts to rapidly analyze a large amount of data and collect it into custom figures.
 
+This is meant to be a guide for beginners, and people already familiar with Python may be able to skip a lot of this.
+
 # How to install the source code
 
 I will walk through source code installation with Windows, because that is what most people use. The same principles apply to Mac and Linux systems, but you need to do some additional compiling of the binaries.
@@ -40,3 +42,26 @@ After installing numpy (not before!), it is time to install scipy with a very si
 
 Now that you have installed numpy and scipy, you can install the remaining libraries from the command line and don't need to download any other files. 
 
+## Installing the remaining libraries
+
+For the remaining libraries, you can easily install them from the command line by typing: `pip install <package1> <package2> ...`. You can either type all packages or install one a time until they are all done. You will need the following packages: matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado
+ multiplierz (Windows only, for Thermo RAW imports).
+
+If you type: `pip install matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado
+ multiplierz`, it should install all the remaining libraries.
+
+## Downloading the UniDec source code
+
+It is easy to download the UniDec source code. Simply go to: [https://github.com/michaelmarty/UniDec](https://github.com/michaelmarty/UniDec) and click the clone or download button. You can download the whole source code package as a zip file. You can also download specific versions under the Release tab: [https://github.com/michaelmarty/UniDec/releases](https://github.com/michaelmarty/UniDec/releases).
+
+It will download a zip file. Extract the files to someplace convenient. 
+
+## Launching UniDec
+
+Depending on your installation, you may be able to just double click Launcher.py in the main UniDec folder, and it will launch the main window. If that doesn't work, just navigate to the UniDec folder with the command line and type `python Launcher.py`. 
+
+# The end
+
+You should now be able to run UniDec from the source code. To learn more about scripting, check out the Get Started section here [https://github.com/michaelmarty/UniDec](https://github.com/michaelmarty/UniDec). 
+
+Let me know how that goes and if you have any questions.
