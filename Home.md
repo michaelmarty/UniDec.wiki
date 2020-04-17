@@ -23,6 +23,7 @@ These pages will describe the main features for UniDec. More are coming.
 # More Info 
 
 Check out our pages on:
+*  [Installing the Source Code](https://github.com/michaelmarty/UniDec/wiki/Installing-the-UniDec-Source-Code)
 *  [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features)
 *  [Advanced Analysis Tools](https://github.com/michaelmarty/UniDec/wiki/Advanced-Features)
 *  [Tips and Tricks](https://github.com/michaelmarty/UniDec/wiki/Tips-and-Tricks)
