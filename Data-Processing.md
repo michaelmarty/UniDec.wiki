@@ -1,4 +1,4 @@
-Data Processing
+
 This section will cover the data processing features in UniDec.
 
 Setting the m/z range
