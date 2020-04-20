@@ -1,6 +1,6 @@
 # Data Processing in UniDec
 
-This section will cover the data processing features in UniDec.
+This section covers the data processing features in UniDec.
 
 ## Setting the _m/z_ Range
 
