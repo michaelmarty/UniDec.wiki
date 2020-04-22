@@ -1,4 +1,4 @@
-#Deconvolution Parameters Part 1
+# Deconvolution Parameters Part 1
 
 The first tab for deconvolution, in yellow, is labeled UniDec Parameters. In this tab, we can set the range of charge states, the mass range, and the sample rate of the deconvolved mass spectrum in daltons (Da).  
 ## Charge Range
