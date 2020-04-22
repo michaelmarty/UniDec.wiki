@@ -12,6 +12,7 @@ For more advanced tutorials check out our tutorial videos on:
 * [Intro to Data Processing](https://www.youtube.com/watch?v=Dp9eNR6sfmU&feature=youtu.be)
 * [Advanced Data Processing](https://youtu.be/MxR3KgWUtGc)
 
+
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
 # Main Pages
@@ -20,6 +21,7 @@ These pages will describe the main features for UniDec. More are coming.
 
 * [Importing Data into UniDec](https://github.com/michaelmarty/UniDec/wiki/Importing-Data-Into-UniDec)
 * [Data Processing](https://github.com/michaelmarty/UniDec/wiki/Data-Processing)
+* [Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Deconvolution-Parameters)
 
 # More Info 
 
