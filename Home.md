@@ -11,6 +11,7 @@ For more advanced tutorials check out our tutorial videos on:
 * [Importing Data into UniDec](https://www.youtube.com/watch?v=y6geXLm9CzI&feature=youtu.be)
 * [Intro to Data Processing](https://www.youtube.com/watch?v=Dp9eNR6sfmU&feature=youtu.be)
 * [Advanced Data Processing](https://youtu.be/MxR3KgWUtGc)
+* [Intro to Deconvolution Parameters](https://youtu.be/vFZpJuVhHT0)
 
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
