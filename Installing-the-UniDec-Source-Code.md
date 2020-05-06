@@ -68,7 +68,7 @@ Let me know how that goes and if you have any questions.
 
 # Common problems
 
-You may find some sort of error like: ImportError: No module named [something]. This means that Python is looking for a specific library and can't find it. The easiest way to fix it is to try opening a command prompt and typing "pip install [something]". Usually, that will install the missing library. Otherwise, it may be that I forgot to upload the file to GitHub, in which case, email me or create an issue in GitHub.
+You may find some sort of error like: ImportError: No module named [something]. This means that Python is looking for a specific library and can't find it. The easiest way to fix it is to try opening a command prompt and typing `pip install [something]`. Usually, that will install the missing library. Otherwise, it may be that I forgot to upload the file to GitHub, in which case, email me or create an issue in GitHub.
 
 # An additional tip
 
