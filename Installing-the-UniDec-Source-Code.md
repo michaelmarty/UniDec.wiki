@@ -65,3 +65,11 @@ Depending on your installation, you may be able to just double click Launcher.py
 You should now be able to run UniDec from the source code. To learn more about scripting, check out the Get Started section here [https://github.com/michaelmarty/UniDec](https://github.com/michaelmarty/UniDec). 
 
 Let me know how that goes and if you have any questions.
+
+# Common problems
+
+You may find some sort of error like: ImportError: No module named [something]. This means that Python is looking for a specific library and can't find it. The easiest way to fix it is to try opening a command prompt and typing "pip install [something]". Usually, that will install the missing library.
+
+# An additional tip
+
+I really like to use PyCharm (https://www.jetbrains.com/pycharm/) for code editing and management. It is a fantastic package for Python programming. 
