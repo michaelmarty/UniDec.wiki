@@ -24,6 +24,7 @@ These pages will describe the main features for UniDec. More are coming.
 * [Data Processing](https://github.com/michaelmarty/UniDec/wiki/Data-Processing)
 * [Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Deconvolution-Parameters)
 * [How does UniDec work?](https://github.com/michaelmarty/UniDec/wiki/How-does-UniDec-work%3F)
+* [Advanced Deconvolution Parameters: Quick Controls](https://github.com/michaelmarty/UniDec/wiki/Advanced-Deconvolution-Parameters:-Quick-Controls)
 
 # More Info 
 
