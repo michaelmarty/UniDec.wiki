@@ -10,7 +10,7 @@ I will walk through source code installation with Windows, because that is what 
 
 ## Install Python 3
 
-Download the Python installer from this website: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/). I'd recommend getting the latest stable release of Python 3. The key is to download the **Windows x86-64 executable installer**. This is the **64-bit version** of Python.
+Download the Python installer from this website: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/). I'd recommend getting Python 3.7. The key is to download the **Windows x86-64 executable installer**. This is the **64-bit version** of Python.
 
 As soon as you launch the installer, **check the button for "Add Python to PATH"**. This will make it easier to install the required libraries by command line.
 
@@ -49,6 +49,8 @@ For the remaining libraries, you can easily install them from the command line b
 
 If you type: `pip install matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado
  multiplierz`, it should install all the remaining libraries.
+
+Note: there are some issues with wxpython 4.1, so for the time being, type `wxpython==4.0.7.post2`.
 
 ## Downloading the UniDec source code
 
