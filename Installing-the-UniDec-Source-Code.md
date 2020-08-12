@@ -44,10 +44,10 @@ Now that you have installed numpy and scipy, you can install the remaining libra
 
 ## Installing the remaining libraries
 
-For the remaining libraries, you can easily install them from the command line by typing: `pip install <package1> <package2> ...`. You can either type all packages or install one a time until they are all done. You will need the following packages: matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado
+For the remaining libraries, you can easily install them from the command line by typing: `pip install <package1> <package2> ...`. You can either type all packages or install one a time until they are all done. You will need the following packages: matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado pythonnet
  multiplierz (Windows only, for Thermo RAW imports).
 
-If you type: `pip install matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado
+If you type: `pip install matplotlib wxpython natsort pymzml networkx h5py pypubsub tornado pythonnet
  multiplierz`, it should install all the remaining libraries.
 
 Note: there are some issues with wxpython 4.1, so for the time being, type `wxpython==4.0.7.post2`.
