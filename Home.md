@@ -17,6 +17,11 @@ For more advanced tutorials check out our tutorial videos on:
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
+
+# Protocol Article
+
+For those looking for a more extensive protocol, check out our article on ChemRxiv: [https://chemrxiv.org/articles/preprint/Deconvolving_Native_and_Intact_Protein_Mass_Spectra_with_UniDec/13417118/1](https://chemrxiv.org/articles/preprint/Deconvolving_Native_and_Intact_Protein_Mass_Spectra_with_UniDec/13417118/1)
+
 # Main Pages
 
 These pages will describe the main features for UniDec. More are coming. 
