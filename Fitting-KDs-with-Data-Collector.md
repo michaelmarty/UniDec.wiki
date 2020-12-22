@@ -2,7 +2,7 @@ The Data Collector module was a precursor to MetaUniDec (which now has many of t
 
 1. **Deconvolve Spectra With UniDec:** I recommend converting all of your data into text files first and saving the text files in the same folder. Then, deconvolve each of these files using UniDec. Make sure you are happy with the deconvolutions. You can use batch processing to quickly work through the files. 
 
-2. **Add Files to Data Collector:** Open the Data Collector module from the launcher and set the directory of your text files in the box at the top (click the "..." button). Then, click add files and select the files you want to add. You will need to select the raw data text files, not anything in the <file_name>_unidecfiles folder. The Data Collector will automatically grab the files it needs from the folder. I recommend clicking and adding the files in the order of increasing ligand concentration to avoid plotting issues.
+2. **Add Files to Data Collector:** Open the Data Collector module from the launcher and set the directory of your text files in the box at the top (click the "..." button). Then, click add files and select the files you want to add. You will need to select the top data text files, not anything in the <file_name>_unidecfiles folder. The Data Collector will automatically grab the files it needs from the folder. I recommend clicking and adding the files in the order of increasing ligand concentration to avoid plotting issues.
 
 3. **Set the Concentrations:** First, set the protein and ligand concentration for each spectrum. You can specify which charge state you want, but I would highly recommend using all charge states. 
 
