@@ -42,3 +42,35 @@ Check out our pages on:
 *  [Using MetaUniDec for Chromatograms](https://github.com/michaelmarty/UniDec/wiki/Using-MetaUniDec-to-Analyze-Chromatograms) 
 * [Frequently Asked Questions](https://github.com/michaelmarty/UniDec/wiki/Frequently-Asked-Questions)
 * [Fitting KDs with the Data Collector](https://github.com/michaelmarty/UniDec/wiki/Fitting-KDs-with-Data-Collector)
+
+# Publications
+
+These are the publications directly relevant to UniDec. Please cite these because citations are our best way to track usage and make the case for continued funding to support UniDec development.
+
+* Original Paper: Please cite this on any paper using UniDec
+
+Marty, M.T.; Baldwin A.J.; Marklund, E.G.; Hochberg, G.K.A.; Benesch, J.L.P.; Robinson C.V. “Bayesian Deconvolution of Mass and Ion Mobility Spectra: From Binary Interactions to Polydisperse Ensembles” Anal. Chem. 2015, 87, 4370-4376.
+
+* MetaUniDec
+
+Reid, D. J.; Diesing, J. M.; Miller, M. A.; Perry, S. M.; Wales, J. A.; Montfort, W. R.; Marty, M. T. MetaUniDec: High-Throughput Deconvolution of Native Mass Spectra. J. Am. Soc. Mass. Spectrom. 2019, 30, 118-127.
+
+* Softmax/Remove Artifacts/Beta Feature
+
+Marty. M.T. “Eliminating Artifacts in Electrospray Deconvolution with a SoftMax Function.” J. Am. Soc. Mass Spectrom. 2019, 30, 2174-2177.
+
+* DScore
+
+Marty, M.T. “A Universal Score for Deconvolution of Intact Protein and Native Electrospray Mass Spectra.” Anal. Chem. 2020, 92, 4395-4401.
+
+* Macromolecular Mass Defect Analysis
+
+Marty, M.T.; Hoi, K.K.; Gault, J.; Robinson, C.V. “Probing the Lipid Annular Belt by Gas-phase Dissociation of Membrane Proteins in Nanodiscs” Angew. Chemie. Int. Ed. 2016, 55, 550-554.
+
+* Point Smoothing
+
+Kostelic, M.M.; Ryan, A.M.; Reid, D.J.; Noun, J.M.; Marty, M.T. Expanding the Types of Lipids Amenable to Native Mass Spectrometry of Lipoprotein Complexes. J. Am. Soc. Mass Spectrom. 2019, 30, 1416-1425.
+
+* DoubleDec
+
+Norris, C.; Keener, J.E.; Perera, S.M.D.C.; Weerasinghe, N.; Fried, S.D.E.; Resager, W.C.; Rohrbough, J.G.; Brown, M.F.; Marty, M.T. “Native Mass Spectrometry Reveals the Simultaneous Binding of Lipids and Zinc to Rhodopsin” Int. J. Mass Spectrom. 2021. 460, 116477.
