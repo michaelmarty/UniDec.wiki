@@ -45,7 +45,7 @@ Check out our pages on:
 
 # Publications
 
-These are the publications directly relevant to UniDec. Please cite these because citations are our best way to track usage and make the case for continued funding to support UniDec development.
+These are the publications directly relevant to UniDec and will have additional details. Please cite these because citations are our best way to track usage and make the case for continued funding to support UniDec development.
 
 * Original Paper: Please cite this on any paper using UniDec
 
