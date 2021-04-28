@@ -49,7 +49,7 @@ These are the publications directly relevant to UniDec and will have additional 
 
 * Original Paper: Please cite this on any paper using UniDec
 
-Marty, M.T.; Baldwin A.J.; Marklund, E.G.; Hochberg, G.K.A.; Benesch, J.L.P.; Robinson C.V. “Bayesian Deconvolution of Mass and Ion Mobility Spectra: From Binary Interactions to Polydisperse Ensembles” Anal. Chem. 2015, 87, 4370-4376.
+Marty, M.T.; Baldwin A.J.; Marklund, E.G.; Hochberg, G.K.A.; Benesch, J.L.P.; Robinson C.V. “[Bayesian Deconvolution of Mass and Ion Mobility Spectra: From Binary Interactions to Polydisperse Ensembles](https://pubs.acs.org/doi/abs/10.1021/acs.analchem.5b00140)” Anal. Chem. 2015, 87, 4370-4376.
 
 * MetaUniDec
 
@@ -57,11 +57,11 @@ Reid, D. J.; Diesing, J. M.; Miller, M. A.; Perry, S. M.; Wales, J. A.; Montfort
 
 * Softmax/Remove Artifacts/Beta Feature
 
-Marty. M.T. “Eliminating Artifacts in Electrospray Deconvolution with a SoftMax Function.” J. Am. Soc. Mass Spectrom. 2019, 30, 2174-2177.
+Marty. M.T. “[Eliminating Artifacts in Electrospray Deconvolution with a SoftMax Function.](https://link.springer.com/article/10.1007/s13361-019-02286-4)” J. Am. Soc. Mass Spectrom. 2019, 30, 2174-2177.
 
 * DScore
 
-Marty, M.T. “A Universal Score for Deconvolution of Intact Protein and Native Electrospray Mass Spectra.” Anal. Chem. 2020, 92, 4395-4401.
+Marty, M.T. “[A Universal Score for Deconvolution of Intact Protein and Native Electrospray Mass Spectra.](https://pubs.acs.org/doi/10.1021/acs.analchem.9b05272)” Anal. Chem. 2020, 92, 4395-4401.
 
 * Macromolecular Mass Defect Analysis
 
