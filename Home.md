@@ -53,7 +53,7 @@ Marty, M.T.; Baldwin A.J.; Marklund, E.G.; Hochberg, G.K.A.; Benesch, J.L.P.; Ro
 
 * MetaUniDec
 
-Reid, D. J.; Diesing, J. M.; Miller, M. A.; Perry, S. M.; Wales, J. A.; Montfort, W. R.; Marty, M. T. MetaUniDec: High-Throughput Deconvolution of Native Mass Spectra. J. Am. Soc. Mass. Spectrom. 2019, 30, 118-127.
+Reid, D. J.; Diesing, J. M.; Miller, M. A.; Perry, S. M.; Wales, J. A.; Montfort, W. R.; Marty, M. T. "[MetaUniDec: High-Throughput Deconvolution of Native Mass Spectra.](https://link.springer.com/article/10.1007%2Fs13361-018-1951-9)" J. Am. Soc. Mass. Spectrom. 2019, 30, 118-127.
 
 * Softmax/Remove Artifacts/Beta Feature
 
@@ -65,12 +65,12 @@ Marty, M.T. “[A Universal Score for Deconvolution of Intact Protein and Native
 
 * Macromolecular Mass Defect Analysis
 
-Marty, M.T.; Hoi, K.K.; Gault, J.; Robinson, C.V. “Probing the Lipid Annular Belt by Gas-phase Dissociation of Membrane Proteins in Nanodiscs” Angew. Chemie. Int. Ed. 2016, 55, 550-554.
+Marty, M.T.; Hoi, K.K.; Gault, J.; Robinson, C.V. “[Probing the Lipid Annular Belt by Gas-phase Dissociation of Membrane Proteins in Nanodiscs](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.201508289)” Angew. Chemie. Int. Ed. 2016, 55, 550-554.
 
 * Point Smoothing
 
-Kostelic, M.M.; Ryan, A.M.; Reid, D.J.; Noun, J.M.; Marty, M.T. Expanding the Types of Lipids Amenable to Native Mass Spectrometry of Lipoprotein Complexes. J. Am. Soc. Mass Spectrom. 2019, 30, 1416-1425.
+Kostelic, M.M.; Ryan, A.M.; Reid, D.J.; Noun, J.M.; Marty, M.T. "[Expanding the Types of Lipids Amenable to Native Mass Spectrometry of Lipoprotein Complexes. J. Am. Soc. Mass Spectrom.](https://link.springer.com/article/10.1007%2Fs13361-019-02174-x)" 2019, 30, 1416-1425.
 
 * DoubleDec
 
-Norris, C.; Keener, J.E.; Perera, S.M.D.C.; Weerasinghe, N.; Fried, S.D.E.; Resager, W.C.; Rohrbough, J.G.; Brown, M.F.; Marty, M.T. “Native Mass Spectrometry Reveals the Simultaneous Binding of Lipids and Zinc to Rhodopsin” Int. J. Mass Spectrom. 2021. 460, 116477.
+Norris, C.; Keener, J.E.; Perera, S.M.D.C.; Weerasinghe, N.; Fried, S.D.E.; Resager, W.C.; Rohrbough, J.G.; Brown, M.F.; Marty, M.T. “[Native Mass Spectrometry Reveals the Simultaneous Binding of Lipids and Zinc to Rhodopsin](https://www.sciencedirect.com/science/article/pii/S1387380620304000)” Int. J. Mass Spectrom. 2021. 460, 116477.
