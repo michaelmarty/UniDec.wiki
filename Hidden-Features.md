@@ -8,6 +8,10 @@ UniDec will automatically remove zeros from the end of the deconvolved mass dist
 
 Starting in Version 3.3, clicking on any plot and hitting _ctrl+C_ on the keyboard will copy an image of the plot to the clipboard so you can paste it into other presentation or word processing programs.
 
+## Copy Data from Plot to Text File
+
+Starting in Version 5, clicking on any plot and hitting _ctrl+u_ on the keyboard will open a Dialog where you can save the data in that plot to a text file.
+
 ## Middle Clicks on Plots
 
 UniDec has an extensive ability to export figures through the File > Save Figure menu. Typically, it exports all of the figures to the <file name>_unidecfiles folder. But, sometimes you want something faster. If you _middle click on any plot_, it will open a save figure dialog. You can save the figure in any location, and by setting the file extension (figure.png or figure.pdf, for example), you can set the type of file it saves as.
