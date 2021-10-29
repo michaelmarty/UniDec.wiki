@@ -74,3 +74,7 @@ Kostelic, M.M.; Ryan, A.M.; Reid, D.J.; Noun, J.M.; Marty, M.T. "[Expanding the 
 * DoubleDec
 
 Norris, C.; Keener, J.E.; Perera, S.M.D.C.; Weerasinghe, N.; Fried, S.D.E.; Resager, W.C.; Rohrbough, J.G.; Brown, M.F.; Marty, M.T. “[Native Mass Spectrometry Reveals the Simultaneous Binding of Lipids and Zinc to Rhodopsin](https://www.sciencedirect.com/science/article/pii/S1387380620304000)” Int. J. Mass Spectrom. 2021. 460, 116477.
+
+* UniDecCD
+
+Kostelic, M.M.; Zak, C.K.; Liu, Y.; Chen, V.; Wu, Z.; Sivinski, J.; Chapman, E.; Marty, M.T. “[UniDecCD: Deconvolution of Charge Detection-Mass Spectrometry Data.](https://pubs.acs.org/doi/10.1021/acs.analchem.1c03181)” Anal. Chem. 2021, DOI:10.1021/acs.analchem.1c03181
