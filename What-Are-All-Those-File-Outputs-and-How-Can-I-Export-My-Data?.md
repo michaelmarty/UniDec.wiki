@@ -18,6 +18,19 @@ You can also set the current parameters as the default set using the Load or Sav
 ## Custom Presets
 Finally, you can create custom presets by pasting these config files into the Presets folder in the UniDec_Windows folder (if you are using the binary) or the unidec_bin/Presets folder (if you are using the source code)
 
+# Other Setup Files
+In addition to the config file, there are three other files that are sometimes used for saving setup data. 
+* **_mfile.dat:** This file saves the mass list used by the "Mass List Window" option, which allows the mass range to be limited to a fixed window around listed masses. 
+* **_manualfile.dat:** This file stores the manual assignment information, which allows certain m/z ranges to be assigned to specific charge states. 
+* **_ofile.dat:** This file stores the information used by the Tools > Oligomer and Mass Tools window for matching potential species to peaks. All these should look similar to the tables in the GUI but in text format. 
+
+# The Actual Data Files
+Ok, enough setup. Let's talk about the actual data files.
+
+* **_rawdata.txt:** This is the raw data saved again as a text file for easy retrieval. 
+* **_input.dat:** The input file is the processed data that UniDec will read in for deconvolution.
+
+
 
 # MetaUniDec is Different
 
