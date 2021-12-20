@@ -1,4 +1,4 @@
-Many people have asked, "How do I export ... from my data in UniDec?" The answer is often that UniDec is already exporting that data. 
+Many people have asked, "How do I export ... from my data in UniDec?" The answer is often that UniDec is already exporting that data. You just have to know where to find it. 
 
 The overall philosophy with UniDec is that you should access to any and all of your data. Thus, I've tried to make the file exports as easy and obvious as possible while still balancing keeping file sizes low and speed fast. You should be able to write scripts to import and process your own data relatively easily. 
 
