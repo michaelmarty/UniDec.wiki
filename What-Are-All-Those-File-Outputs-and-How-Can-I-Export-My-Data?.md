@@ -45,21 +45,24 @@ These next files are produced by UniDec as the results of the deconvolution:
 ## Peak Detection
 After you pick peaks, an additional set of data will be exported:
 
-* **_peaks.dat:* This is a simple list of peaks with mass in the first column and intensity in the second column.
+* **_peaks.dat:** This is a simple list of peaks with mass in the first column and intensity in the second column.
 
+If you run batch or click Analysis > Export Peaks Parameters and Data, you can get a bunch of other useful data on the selected peaks:
 
+* **_peakparam.dat:** This file has lots of useful information, including the peak height, peak area, centroid mass, apex mass, FWHM, average charge, and standard deviation of the charge state distribution. See headers in the file for what each column means.
+* **_mzpeakdata.dat and _chargedata.dat:** These two files contain the m/z and intensity values (respectively) for each charge state of each peak. The rows represent different peaks with columns representing different charge states. There is also a version called _chargedata_areas.dat that has peak areas rather than peak height for each. 
 
-
-
+# Other Files
+Other windows such as the 2D Grid Extraction and the Mass Defect windows will export text files giving the outputs from those modules. Contact me if you need help interpreting them, and I'll add more here as needed.
 
 # Figures
 
 
-# UniDecCD NPZ File
-
 
 # Shortcut to Export Plot Data
 
+# UniDecCD NPZ File
+UniDecCD (UCD) uses a special compressed numpy file type to store data after retrieving it from the raw file. This file will be called _rawdata.npz. You can load this in Python with: `np.load(path)['data']`. 
 
 # MetaUniDec is Different
 
