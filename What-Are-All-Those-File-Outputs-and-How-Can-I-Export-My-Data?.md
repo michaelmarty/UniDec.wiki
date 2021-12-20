@@ -1,4 +1,10 @@
-Many people have asked, "How do I export ... from my data in UniDec?" The answer is often that UniDec is already exporting that data. To help you make sense of all these files, I've put together this wiki explaining what UniDec exports and what it means. This is not an exhaustive list, but it should hopefully answer most questions. I'll add to it as people have more questions. 
+Many people have asked, "How do I export ... from my data in UniDec?" The answer is often that UniDec is already exporting that data. 
+
+The overall philosophy with UniDec is that you should access to any and all of your data. Thus, I've tried to make the file exports as easy and obvious as possible while still balancing keeping file sizes low and speed fast. You should be able to write scripts to import and process your own data relatively easily. 
+
+If there is data that you would like to get at but can't find below, let me know, and I can usually add in a quick export to dump the data out to someplace you can get it. 
+
+To help you make sense of all these files, I've put together this wiki explaining what UniDec exports and what it means. This is not an exhaustive list, but it should hopefully answer most questions. I'll add to it as people have more questions. 
 
 # Where does everything go?
 When you open a file with UniDec, it creates a **unidecfiles** folder to store all the inputs and outputs. If you open a file, like a Thermo Raw, mzML, or text file, it will create the folder as \<filename\>_unidecfiles in the same directory as the file you opened. If you open a directory, like a Waters Raw or Agilent .d file, it will create a \<filename\>_rawdata.txt file *inside* the directory and create the _unidecfiles directory next to it. 
