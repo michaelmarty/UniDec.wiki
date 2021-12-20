@@ -25,11 +25,40 @@ In addition to the config file, there are three other files that are sometimes u
 * **_ofile.dat:** This file stores the information used by the Tools > Oligomer and Mass Tools window for matching potential species to peaks. All these should look similar to the tables in the GUI but in text format. 
 
 # The Actual Data Files
-Ok, enough setup. Let's talk about the actual data files.
+Ok, enough setup. Let's talk about the actual data files. 
+
+## The Input Data Files
+These two files are produced prior to deconvolution:
 
 * **_rawdata.txt:** This is the raw data saved again as a text file for easy retrieval. 
 * **_input.dat:** The input file is the processed data that UniDec will read in for deconvolution.
 
+## Deconvolution Results
+These next files are produced by UniDec as the results of the deconvolution:
+
+* **_mass.txt:** This is probably the most useful output. It lists the deconvolved mass with the mass in the first column and intensity in the second.
+* **_error.txt:** This file lists some simple parameters from the deconvolution, like the time, number of iterations, scores, and error of the fit.
+* **_fitdat.bin:** This file has the fit data showing how well the deconvolution fits the original m/z data. To save space, this file is exported as a binary file rather than a text file. It is an array of floats with the length equal to the length of the input data. Because the m/z values are already present in the input file and are identical to that, this file only has the intensity of the fit values. If you need the m/z values, import them from the _input.dat file.
+* **_grid.bin:** This file has the 2D m/z vs. charge deconvolution results. It is stored as a 1D list of intensity float values in a binary file. After you import it, you will need to reshape it into a 2D array of intensity values with the first dimension equal to the length of the input data. The second dimension is the charge state, the length will be based on the startz and endz in the config file. 
+* **_massgrid.bin:** This file has the 2D mass vs. charge deconvolution results. Similar to the _grid.bin file, it is a 1D list of floats in a binary file. The only difference is that the first dimension is the length of the mass file. 
+
+## Peak Detection
+After you pick peaks, an additional set of data will be exported:
+
+* **_peaks.dat:* This is a simple list of peaks with mass in the first column and intensity in the second column.
+
+
+
+
+
+
+# Figures
+
+
+# UniDecCD NPZ File
+
+
+# Shortcut to Export Plot Data
 
 
 # MetaUniDec is Different
