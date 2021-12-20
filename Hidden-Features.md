@@ -8,7 +8,7 @@ UniDec will automatically remove zeros from the end of the deconvolved mass dist
 
 Starting in Version 3.3, clicking on any plot and hitting _ctrl+C_ on the keyboard will copy an image of the plot to the clipboard so you can paste it into other presentation or word processing programs.
 
-## Copy Data from Plot to Text File
+## Export Data from Plot to Text File
 
 Starting in Version 5, clicking on any plot and hitting _ctrl+u_ on the keyboard will open a Dialog where you can save the data in that plot to a text file.
 
