@@ -1,12 +1,10 @@
-Many people have asked, "How do I export ... from my data in UniDec?" The answer is often that UniDec is already exporting that data. To help you make sense of all these files, I've put together this wiki explaining what UniDec exports and what it means.
+Many people have asked, "How do I export ... from my data in UniDec?" The answer is often that UniDec is already exporting that data. To help you make sense of all these files, I've put together this wiki explaining what UniDec exports and what it means. This is not an exhaustive list, but it should hopefully answer most questions. I'll add to it as people have more questions. 
 
 # Where does everything go?
-
 When you open a file with UniDec, it creates a **unidecfiles** folder to store all the inputs and outputs. If you open a file, like a Thermo Raw, mzML, or text file, it will create the folder as \<filename\>_unidecfiles in the same directory as the file you opened. If you open a directory, like a Waters Raw or Agilent .d file, it will create a \<filename\>_rawdata.txt file *inside* the directory and create the _unidecfiles directory next to it. 
 **Note, when you see _something.ext below, assume adds the filename stem to the top to mean \<filename\>_something.ext.**
 
 # The Config File
-
 Arguably, the most important file in the folder is the _conf.dat file, which is the config file. This simple text file has all of the config parameters for the deconvolution and plotting in the Python GUI. It is listed simply as `parameter_name value`. When UniDec runs, it simply calls `unidec.exe <filename>_conf.dat`. All the info it needs is embedded in that config file. This config file is overwritten pretty much any time you click a button on UniDec to keep it constantly updated with the parameters on the GUI. If you want to save an old config, just copy/paste this text file or rename it.
 
 ## Loading a Config File 
@@ -56,16 +54,18 @@ If you run batch or click Analysis > Export Peaks Parameters and Data, you can g
 Other windows such as the 2D Grid Extraction and the Mass Defect windows will export text files giving the outputs from those modules. Contact me if you need help interpreting them, and I'll add more here as needed.
 
 # Figures
+Figures are also output in the same _unidecfiles folder. There are several presets for figure exports (PNG, PDF, EPS) in the File > Save Figures Presets menu. You can also generate a PDF report there (will need to install MikTex, see main page for info). You can also use the File > Save Figures As menu to customize your figure save outputs, including the size and file format.  
 
-
+# Shortcut to Open Folder
+If you are struggling to find where UniDec is saving the files, you can use the Advance > Open Saved File Directory option to open the directory where everything is saved. 
 
 # Shortcut to Export Plot Data
+There are some awesome shortcuts to copy data or figures from plots, which basically let you export any data you see plotted. See [the Hidden Features Wiki Page](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features) for more info.
 
 # UniDecCD NPZ File
 UniDecCD (UCD) uses a special compressed numpy file type to store data after retrieving it from the raw file. This file will be called _rawdata.npz. You can load this in Python with: `np.load(path)['data']`. 
 
 # MetaUniDec is Different
-
 MetaUniDec was invented in part to avoid the hassle of all these text files. As such, it collects all of this data within an HDF5 file. The HDF5 file is easy to access with different programming languages, and you can use the HDFView software [https://www.hdfgroup.org/downloads/hdfview/](https://www.hdfgroup.org/downloads/hdfview/). HDFView allows you to easily copy/paste data arrays from the HDF5 and into something like Excel. Much of the data structures and nomenclature are the same and are described in the original paper: [https://link.springer.com/article/10.1007%2Fs13361-018-1951-9](https://link.springer.com/article/10.1007%2Fs13361-018-1951-9). The 2D arrays are often loaded as flattened into 1D and will need to be reshaped into a 2D array.
 
 # Some technical history
