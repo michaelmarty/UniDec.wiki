@@ -5,10 +5,23 @@ Many people have asked, "How do I export ... from my data in UniDec?" The answer
 When you open a file with UniDec, it creates a **unidecfiles** folder to store all the inputs and outputs. If you open a file, like a Thermo Raw, mzML, or text file, it will create the folder as \<filename\>_unidecfiles in the same directory as the file you opened. If you open a directory, like a Waters Raw or Agilent .d file, it will create a \<filename\>_rawdata.txt file *inside* the directory and create the _unidecfiles directory next to it. 
 **Note, when you see _something.ext below, assume adds the filename stem to the top to mean \<filename\>_something.ext.**
 
+# The Config File
+
+Arguably, the most important file in the folder is the _conf.dat file, which is the config file. This simple text file has all of the config parameters for the deconvolution and plotting in the Python GUI. It is listed simply as `parameter_name value`. When UniDec runs, it simply calls `unidec.exe <filename>_conf.dat`. All the info it needs is embedded in that config file. This config file is overwritten pretty much any time you click a button on UniDec to keep it constantly updated with the parameters on the GUI. If you want to save an old config, just copy/paste this text file or rename it.
+
+## Loading a Config File 
+If you want to load an old text file or one from another data set, you can click Tools \> Load External Config File. You can also drag and drop a _conf.dat file into the main window to automatically load the settings. 
+
+## Default Config Files
+You can also set the current parameters as the default set using the Load or Save Default Config under the File menu. This simply exports a conf.dat file into the top directory of UniDec that can be retrieved simply in the future. 
+
+## Custom Presets
+Finally, you can create custom presets by pasting these config files into the Presets folder in the UniDec_Windows folder (if you are using the binary) or the unidec_bin/Presets folder (if you are using the source code)
+
 
 # MetaUniDec is Different
 
-MetaUniDec was invented in part to avoid the hassle of all these text files. As such, it collects all of this data within an HDF5 file. The HDF5 file is easy to access with different programming languages, and you can use the HDFView software [https://www.hdfgroup.org/downloads/hdfview/](https://www.hdfgroup.org/downloads/hdfview/)
+MetaUniDec was invented in part to avoid the hassle of all these text files. As such, it collects all of this data within an HDF5 file. The HDF5 file is easy to access with different programming languages, and you can use the HDFView software [https://www.hdfgroup.org/downloads/hdfview/](https://www.hdfgroup.org/downloads/hdfview/). HDFView allows you to easily copy/paste data arrays from the HDF5 and into something like Excel. Much of the data structures and nomenclature are the same and are described in the original paper: [https://link.springer.com/article/10.1007%2Fs13361-018-1951-9](https://link.springer.com/article/10.1007%2Fs13361-018-1951-9). The 2D arrays are often loaded as flattened into 1D and will need to be reshaped into a 2D array.
 
 # Some technical history
 UniDec was originally written only as C code, and there was a Mathematica script that I used to call the executable and plot the results. Mathematica defaults to exporting text files as *.dat*. I quickly switched to Python as the primary API and GUI interface, but I kept the convention of naming any exports from the Python code as .dat. Conversely, the outputs from the C code are *.txt*. It's a minor technical artifact, but I'm listing it in case anyone finds it useful or interesting. 
