@@ -43,6 +43,7 @@ Check out our pages on:
 *  [Using MetaUniDec for Chromatograms](https://github.com/michaelmarty/UniDec/wiki/Using-MetaUniDec-to-Analyze-Chromatograms) 
 * [Frequently Asked Questions](https://github.com/michaelmarty/UniDec/wiki/Frequently-Asked-Questions)
 * [Fitting KDs with the Data Collector](https://github.com/michaelmarty/UniDec/wiki/Fitting-KDs-with-Data-Collector)
+* [How do I get the Error from a Deconvolution?](https://github.com/michaelmarty/UniDec/wiki/How-do-I-get-the-error-for-a-deconvolution)
 
 # Publications
 
