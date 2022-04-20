@@ -26,3 +26,7 @@ Finally, _space + middle click_ on 1D plots will label the most abundant peaks o
 
 If you right click on the Mass Spectrum plot, it will enter that zoomed range as the new max and min m/z. 
 
+**Smashing!**
+
+If you zoom into a specific region of the m/z spectrum, hold control, and double right click (read that carefully), you can "smash" that part of the spectrum, meaning it will set it to zero.
+
