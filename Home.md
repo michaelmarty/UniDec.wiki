@@ -47,7 +47,7 @@ Check out our pages on:
 
 For those interested in learning programming from scratch, I'm going to try putting something together here:
 
-* [How do I learn to programming?](https://github.com/michaelmarty/UniDec/wiki/How-do-I-learn-to-program)
+* [How do I learn to program?](https://github.com/michaelmarty/UniDec/wiki/How-do-I-learn-to-program)
 
 # Publications
 
