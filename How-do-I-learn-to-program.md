@@ -1,4 +1,4 @@
-# How do I learn to Program?
+# How do I learn to program?
 
 One question I get asked sometimes, by my own students and others, is how to learn programming. There are two primary challenges to getting started. First, you need to know the language. This tends to be relative easy with a few tutorials. Second, you need to learn how to think programmatically. This tends to be much harder. The best way to learn both is to start with a problem or goal and then work on solving it. 
 
