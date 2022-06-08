@@ -45,6 +45,10 @@ Check out our pages on:
 * [Fitting KDs with the Data Collector](https://github.com/michaelmarty/UniDec/wiki/Fitting-KDs-with-Data-Collector)
 * [How do I get the Error from a Deconvolution?](https://github.com/michaelmarty/UniDec/wiki/How-do-I-get-the-error-for-a-deconvolution)
 
+For those interested in learning programming from scratch, I'm going to try putting something together here:
+
+* [How do I learn to programming?](https://github.com/michaelmarty/UniDec/wiki/How-do-I-learn-to-program)
+
 # Publications
 
 These are the publications directly relevant to UniDec and will have additional details. Please cite these because citations are our best way to track usage and make the case for continued funding to support UniDec development.
