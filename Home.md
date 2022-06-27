@@ -20,7 +20,7 @@ Other videos are coming, so please stay tuned and let us know if you have sugges
 
 # Protocol Article
 
-For those looking for a more extensive protocol, check out our article on ChemRxiv: [https://chemrxiv.org/articles/preprint/Deconvolving_Native_and_Intact_Protein_Mass_Spectra_with_UniDec/13417118/1](https://chemrxiv.org/articles/preprint/Deconvolving_Native_and_Intact_Protein_Mass_Spectra_with_UniDec/13417118/1)
+For those looking for a more extensive protocol, check out our article on [ChemRxiv](https://chemrxiv.org/articles/preprint/Deconvolving_Native_and_Intact_Protein_Mass_Spectra_with_UniDec/13417118/1) or [Methods in Molecular Biology](https://link.springer.com/protocol/10.1007/978-1-0716-2325-1_12)
 
 # Main Pages
 
@@ -56,6 +56,10 @@ These are the publications directly relevant to UniDec and will have additional 
 * Original Paper: Please cite this on any paper using UniDec
 
 Marty, M.T.; Baldwin A.J.; Marklund, E.G.; Hochberg, G.K.A.; Benesch, J.L.P.; Robinson C.V. “[Bayesian Deconvolution of Mass and Ion Mobility Spectra: From Binary Interactions to Polydisperse Ensembles](https://pubs.acs.org/doi/abs/10.1021/acs.analchem.5b00140)” Anal. Chem. 2015, 87, 4370-4376.
+
+* General Protocol
+
+Kostelic, M.M.; Marty, M.T.: [Deconvolving Native and Intact Protein Mass Spectra with UniDec](https://link.springer.com/protocol/10.1007/978-1-0716-2325-1_12). In Proteoform Identification: Methods and Protocols; Sun, L., Liu, X., Eds.; Springer US: New York, NY, 2022; pp 159-180.
 
 * MetaUniDec
 
