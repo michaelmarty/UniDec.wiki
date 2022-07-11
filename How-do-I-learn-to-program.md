@@ -6,7 +6,7 @@ Ideally, start with some example data or a simple test system where you can trac
 
 Here's a rough guide that I'll try to keep working on for suggestions on where to start and what to do.
 
-1) First, do a simple Python tutorial online to learn the language. Don't spend too much time on it. You just need to learn some of the basics about syntax and key functions to use. Don't pay for anything; save your money. If you can find it, look for tutorials that include numpy, matplotlib, and probably pandas. I'll post some links here someday (or you can), but I'm still building this now...
+1) First, do a simple Python tutorial online to learn the language. Don't spend too much time on it. You just need to learn some of the basics about syntax and key functions to use. Don't pay for anything; save your money. If you can find it, look for tutorials that include numpy, matplotlib, and probably pandas. This is a pretty good one [https://www.learnpython.org/](https://www.learnpython.org/).
 
 2) Once you have the basic syntax down (maybe before if your tutorial is not online and requires this), set up your computer for programming. Download and install Python. I highly recommend PyCharm as an Integrated Development Environment (IDE). An IDE is a program specifically designed to help you program and test code. It is a huge benefit to have at all stages. 
 
