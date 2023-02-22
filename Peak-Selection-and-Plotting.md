@@ -4,7 +4,7 @@ After you have deconvolved your data, you will see the deconvolved mass distribu
 
 * _Peak Detection Range (Da)_: The peak detection range specifies the local window to consider when detecting a peak. A peak needs to be the local max within a window of +/- this range to be considered a peak. For example, if you set the window as 10 Da, only peaks within a window of +/- 10 Da will be considered peak. Any other local maximum are ignored. 
 
-* Peak Detection Threshold: The peak detection threshold specifies how tall the relative peak height (normalized to a max spectrum intensity of 1) needs to be to considered a peak. For example, a threshold of 0.1 would mean that any peaks below a 10% max intensity would be ignored. If you set this to 0, any local maximum (within the defined detection range) are counted. 
+* _Peak Detection Threshold_: The peak detection threshold specifies how tall the relative peak height (normalized to a max spectrum intensity of 1) needs to be to considered a peak. For example, a threshold of 0.1 would mean that any peaks below a 10% max intensity would be ignored. If you set this to 0, any local maximum (within the defined detection range) are counted. 
 
 To pick peaks, simply click the "Peak Detection" button in the red panel, the red button at the top of the controls, or click Ctrl+P. 
 
@@ -22,9 +22,13 @@ To see the isolated m/z distribution from each mass peak, simply click the "Plot
 
 There are a few key parameters that you can adjust to improve the look of these plots and to get additional information out of your data.
 
-* Peak Normalization: Normally the peak is normalized so that the highest peak is 100 ("Max" normalization mode). If you would like to normalize to the sum, so that the total summed intensity of all peaks is 100, you can select "Total" and then click Peak Detection again. You can also turn off normalization to get the raw intensities of each deconvolved peak. This is especially useful when you turn off data normalization in the [Additional Data Processing Parameters](https://github.com/michaelmarty/UniDec/wiki/Data-Processing). 
+* _Peak Normalization_: Normally the peak is normalized so that the highest peak is 100 ("Max" normalization mode). If you would like to normalize to the sum, so that the total summed intensity of all peaks is 100, you can select "Total" and then click Peak Detection again. You can also turn off normalization to get the raw intensities of each deconvolved peak. This is especially useful when you turn off data normalization in the [Additional Data Processing Parameters](https://github.com/michaelmarty/UniDec/wiki/Data-Processing). 
 
-* Marker Threshold: 
+* _Marker Threshold_: UniDec needs a way to decide which markers need to be displayed on the plot. Otherwise, it would put markers at all possible charge states. This parameter tells it what relative signal intensity to use as the cutoff. This cutoff intensity is relative to the max intensity of _each peak_, not the global. For example, the default setting is 0.1, which means that any charge states with less than 10% relative intensity of the highest peak in each charge series will be ignored. For a peak with a max relative intensity of 0.5, this will mean markers will only be plotted when the deconvolved signal is above 0.05. 
+
+* _Species Separation_: This defines how much space to put between cascading plots on the waterfall plot (see above). 
+
+* _Integration Range_: When you pick peaks, UniDec will tell you their peak height. But, it is possible to also show peak areas by integrating. Here, you set the integration range. You can specify asymmetric integration by putting different values (-30 and 40 for example) for the high and low integration range. Unfortunately, it will use the same integration range across the spectrum, but contact me if this is a problem. To integrate peaks, click "Analysis > Integrate Peaks" or Ctrl+I. After integration, the peak panel will update to display the peak areas. Note, these are normalized as specified by the normalization box above. It will also show the integration of each peak on the mass distribution and update the bar chart to reflect peak areas rather than peak heights. 
 
 
 
