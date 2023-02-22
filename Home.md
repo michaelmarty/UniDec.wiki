@@ -31,6 +31,7 @@ These pages will describe the main features for UniDec. More are coming.
 * [Basic Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Deconvolution-Parameters)
 * [How does UniDec work?](https://github.com/michaelmarty/UniDec/wiki/How-does-UniDec-work)
 * [Quick Controls](https://github.com/michaelmarty/UniDec/wiki/Quick-Controls)
+* [Advanced Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Advanced-Deconvolution-Parameters)
 
 # More Info 
 
