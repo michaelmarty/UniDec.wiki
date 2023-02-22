@@ -38,6 +38,10 @@ These pages will describe the main features for UniDec. More are coming.
 * [Quick Controls](https://github.com/michaelmarty/UniDec/wiki/Quick-Controls)
 * [Advanced Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Advanced-Deconvolution-Parameters)
 
+## Peaks and Plotting
+
+* [Peak Selection and Plotting](https://github.com/michaelmarty/UniDec/wiki/Peak-Selection-and-Plotting)
+
 # More Info 
 
 Check out our pages on:
