@@ -30,6 +30,10 @@ There are a few key parameters that you can adjust to improve the look of these 
 
 * _Integration Range_: When you pick peaks, UniDec will tell you their peak height. But, it is possible to also show peak areas by integrating. Here, you set the integration range. You can specify asymmetric integration by putting different values (-30 and 40 for example) for the high and low integration range. Unfortunately, it will use the same integration range across the spectrum, but contact me if this is a problem. To integrate peaks, click "Analysis > Integrate Peaks" or Ctrl+I. After integration, the peak panel will update to display the peak areas. Note, these are normalized as specified by the normalization box above. It will also show the integration of each peak on the mass distribution and update the bar chart to reflect peak areas rather than peak heights. 
 
+# Raw vs. Centroid
+
+There are also options to select "Reconvolved/Profile" or "Raw/Centroid" mode. As part of [UniDec deconvolution](https://github.com/michaelmarty/UniDec/wiki/How-does-UniDec-work), a Richardson-Lucy deconvolution can be applied (when the peak FWHM is set above 0) that has the effect of sharpening peaks. It doesn't create true centroids, but the raw deconvolution results (selected by "Raw/Centroid") mode can have peak widths that are less than the experimental data. You may want this to improve the resolution. However, if you want to match the raw data as closely as possible, UniDec can add back in the peak convolution with the "Reconvolved/Profile" setting, which should look close to the raw data. Both will look the same with the peak FWHM is set to 0. 
+
 # Other Useful Plotting Options
 
 In the last Additional Plotting Parameters tab, there are a handful of useful controls from plots throughout the program.
@@ -47,4 +51,24 @@ Important Note: If you have read this far, well done. Lots of respect from me. Y
 Two additional buttons are present on the bottom. The "Replot" button is useful for just replotting what is present on the main panel. It doesn't automatically update the settings, so you will need to click this after you make a change. 
 
 The "Plot Composite" button only works after you have clicked "Plot Peaks" to generate the individual isolated m/z spectra for each peak. After doing that, you can sum all of these together into a composite spectrum by clicking this button. Note, you can ignore specific peaks by right clicking on the plot panel to generate sums that only include subsets of peaks. 
+
+# MetaUniDec and UniChrom Extraction
+
+MetaUniDec and UniChrom have a few additional options relating to peak extraction. In both, peaks are selected from the summed deconvolved mass distribution, not individual spectra (although this is an option with "Experimental > Get Scan Peaks"). After detecting peaks, there are different ways you can extract quantitative information from the peaks. Some experiments need information on peak height/area. You can get this by adjusting the "How to Extract Peaks" combo box. The options are:
+
+* Height: Peak height at exactly the mass value of the peak. Window and Threshold are ignored.
+* Local Max: Peak height but not exactly at the mass value specified. Looks for the local max from mass - window to mass + window. Threshold is ignored.
+* Area: Peak area centered at the mass value with the integration ranging from mass - window to mass + window. Threshold can be used to specify the minimum relative intensity to include, which is useful to avoid integrating noise. 
+* Estimated Area: Will estimate the area assuming a Gaussian peak from the height and the FWHM. Window and Threshold are ignored. 
+
+However, it is also useful sometimes to extract peak position in mass. There are several ways to do this.
+
+* Local Max Position: Reports the mass position of the local max within a range from mass - window to mass + window. Threshold is ignored.
+* Center of Mass: Reports the centroid of a peak within the range of mass - window to mass + window. Threshold can be used to exclude intensity values below a specific relative amount. 
+
+After extracting the relevant peak information, there are several ways to normalize the information. "None" is default and will just report the absolute extracted values, which is usually what you will want when extracting mass information. "Max" and "Sum" will normalize each scan so that the extracted values within the have a maximum or sum of 1, respectively. This is most useful when looking for changes in relative abundance between different species. "Peak Max" and "Peak Sum" will normalize each single peak across all scans (rather than all peaks within each single scan), such that the max or total peak extracts are 1, respectively. 
+
+# MetaUniDec and UniChrom Additional Plotting Options
+
+MetaUniDec have additional options for generating 2D plots. 
  
