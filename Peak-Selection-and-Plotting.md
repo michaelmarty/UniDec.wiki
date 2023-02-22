@@ -44,5 +44,7 @@ In the last Additional Plotting Parameters tab, there are a handful of useful co
 
 Important Note: If you have read this far, well done. Lots of respect from me. You should also check out the [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features) page to learn more about how to manipulate plots. For example, did you know that you can edit the default font size? Check out how to do it there.
 
+Two additional buttons are present on the bottom. The "Replot" button is useful for just replotting what is present on the main panel. It doesn't automatically update the settings, so you will need to click this after you make a change. 
 
+The "Plot Composite" button only works after you have clicked "Plot Peaks" to generate the individual isolated m/z spectra for each peak. After doing that, you can sum all of these together into a composite spectrum by clicking this button. Note, you can ignore specific peaks by right clicking on the plot panel to generate sums that only include subsets of peaks. 
  
