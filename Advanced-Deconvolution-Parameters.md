@@ -20,7 +20,7 @@ The m/z to Mass transformation controls how the UniDec converts the m/z axis (wh
 
 # Adduct Mass
 
-The Adduct Mass setting described the mass of the electrospray adduct. In positive mode, this is almost always a proton. In negative mode, it should be the negative mass of a proton. There is a button below this to select negative mode, which just automatically sets this value. If you are using crazy sodium adduct samples or something, you could adjust this, but most users will only use plus or minus protons. 
+The Adduct Mass setting described the mass of the electrospray adduct. In positive mode, this is almost always a proton. In negative mode, it should be the negative mass of a proton. There is a button below this to select negative mode, which just automatically sets this value. If you are using crazy sodium adduct samples or something, you could adjust this, but most users will only use plus or minus protons. Note, in Version 5.2.1 and later, UniDec will attempt to automatically read the polarity from Raw and mzML data types. However, you should still check this. 
 
 # Charge Scaling
 
