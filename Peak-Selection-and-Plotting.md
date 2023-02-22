@@ -70,5 +70,11 @@ After extracting the relevant peak information, there are several ways to normal
 
 # MetaUniDec and UniChrom Additional Plotting Options
 
-MetaUniDec have additional options for generating 2D plots. 
+MetaUniDec have additional options for generating 2D plots in various forms.
+
+There is also a unique option to to "Fast Profile" and "Fast Centroid", which speed up the analysis by not writing some less important data structures to the hard drive. This means that certain plots cannot be generated, primarily the 2D animations of mass vs. charge and m/z vs. charge for each spectrum. But, try it out if you want to get speed and are only using basic plots. 
+
+There is also a color map selector for the spectrum colors. 
+
+Finally, there is an option to help with plotting large data sets by only selecting every _n_ plots to show if the total number is over a certain limit.
  
