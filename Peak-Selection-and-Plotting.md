@@ -30,7 +30,19 @@ There are a few key parameters that you can adjust to improve the look of these 
 
 * _Integration Range_: When you pick peaks, UniDec will tell you their peak height. But, it is possible to also show peak areas by integrating. Here, you set the integration range. You can specify asymmetric integration by putting different values (-30 and 40 for example) for the high and low integration range. Unfortunately, it will use the same integration range across the spectrum, but contact me if this is a problem. To integrate peaks, click "Analysis > Integrate Peaks" or Ctrl+I. After integration, the peak panel will update to display the peak areas. Note, these are normalized as specified by the normalization box above. It will also show the integration of each peak on the mass distribution and update the bar chart to reflect peak areas rather than peak heights. 
 
+# Other Useful Plotting Options
 
+In the last Additional Plotting Parameters tab, there are a handful of useful controls from plots throughout the program.
+
+* _2D Color Map_: This specifies the colormap of the 2D heatmap plots. Any matplotlib colormap can be selected. 
+
+* _Peaks Color Map_: Specifies the colormap for the peaks. Note, these colors can be changed manually by right clicking peaks in the Peak Panel and selecting "Color Select"
+
+* _Discrete Plot_: The 2D plots in UniDec are by default smooth contour plots. If you want to make them into discrete plots with regular colored rectangles, check this box. Discrete plots are definitely faster, but I think they usually don't look as nice. But, feel free to turn this on if you have very dense data, and plotting is becoming a bottleneck. 
+
+* _Publication Mode_: Maybe the best feature. Clicking this box (on by default), formats the plots in a nice, publication ready, way. If you turn this off, it will include additional markers and axes that are useful in visualization but may not look as clean. 
+
+Important Note: If you have read this far, well done. Lots of respect from me. You should also check out the [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features) page to learn more about how to manipulate plots. For example, did you know that you can edit the default font size? Check out how to do it there.
 
 
  
