@@ -4,6 +4,10 @@ The basic [Basic Deconvolution Parameters page](https://github.com/michaelmarty/
 
 # Detailed Peak Shape Controls
 
-As described in the [Quick Controls page](https://github.com/michaelmarty/UniDec/wiki/Quick-Controls) page, the peak width defined for the deconvolution can be a very important aspect of the deconvolution. There are tools for detecting the peak width (see the Quick Controls page). 
+As described in the [Quick Controls page](https://github.com/michaelmarty/UniDec/wiki/Quick-Controls) page, the peak width defined for the deconvolution can be a very important aspect of the deconvolution. There are tools for detecting the peak width (see the Quick Controls page). Here, you can manually edit the peak FWHM and the peak shape. The [Gaussian](https://en.wikipedia.org/wiki/Gaussian_function) and [Lorentzian](https://en.wikipedia.org/wiki/Cauchy_distribution) peak shapes are standard. The "Split G/L" has a Gaussian peak shape on the low mass side and a Lorentzian peak shape on the high mass side. They are matched to be symmetric at the half maximum, but the Lorentzian tail will then extend further at higher mass. This asymmetric peak simulates adduction common in native MS.
+
+# Detailed Quick Control Parameters
+
+Next, you can precisely control the Beta, Charge Smooth Width, Point Smooth Width, and Mass Smooth Width that are operated by the quick controls.
 
 
