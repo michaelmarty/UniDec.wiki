@@ -94,3 +94,7 @@ Norris, C.; Keener, J.E.; Perera, S.M.D.C.; Weerasinghe, N.; Fried, S.D.E.; Resa
 * UniDecCD
 
 Kostelic, M.M.; Zak, C.K.; Liu, Y.; Chen, V.; Wu, Z.; Sivinski, J.; Chapman, E.; Marty, M.T. “[UniDecCD: Deconvolution of Charge Detection-Mass Spectrometry Data.](https://pubs.acs.org/doi/10.1021/acs.analchem.1c03181)” Anal. Chem. 2021, DOI:10.1021/acs.analchem.1c03181
+
+* A Discussion of the Fundamentals in Error and Uncertainty Calculation
+
+Marty, M.T. "[Fundamentals: How Do We Calculate Mass, Error, and Uncertainty in Native Mass Spectrometry?](https://pubs.acs.org/doi/full/10.1021/jasms.2c00218)" J. Am. Soc. Mass. Spectr. 2022, DOI: 10.1021/jasms.1022c00218.
