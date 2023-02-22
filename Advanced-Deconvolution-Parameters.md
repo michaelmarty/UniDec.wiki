@@ -8,6 +8,6 @@ As described in the [Quick Controls page](https://github.com/michaelmarty/UniDec
 
 # Detailed Quick Control Parameters
 
-Next, you can precisely control the Beta, Charge Smooth Width, Point Smooth Width, and Mass Smooth Width that are operated by the quick controls.
+Next, you can precisely control the Beta, Charge Smooth Width, Point Smooth Width, and Mass Smooth Width that are operated by the quick controls. There are a few hidden features here that may be worth exploring. Using negative values for the Mass and Charge Smooth Widths will use a different smoothing function for the mass and charge smoothing/filtering (see [How does UniDec Work?](https://github.com/michaelmarty/UniDec/wiki/How-does-UniDec-work)). The positive values use a log mean filter. Negative values use a Gaussian filter. The negative values can be very useful when there is a broad charge or mass distribution. Feel free to explore!
 
 
