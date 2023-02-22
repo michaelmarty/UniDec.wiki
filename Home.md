@@ -26,8 +26,13 @@ For those looking for a more extensive protocol, check out our article on [ChemR
 
 These pages will describe the main features for UniDec. More are coming. 
 
+## Data Importing and Processing
+
 * [Importing Data into UniDec](https://github.com/michaelmarty/UniDec/wiki/Importing-Data-Into-UniDec)
 * [Data Processing](https://github.com/michaelmarty/UniDec/wiki/Data-Processing)
+
+## Deconvolution
+
 * [Basic Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Deconvolution-Parameters)
 * [How does UniDec work?](https://github.com/michaelmarty/UniDec/wiki/How-does-UniDec-work)
 * [Quick Controls](https://github.com/michaelmarty/UniDec/wiki/Quick-Controls)
