@@ -32,9 +32,15 @@ To understand the potential uncertainties in your data, right click on any peak 
 
 Note, as mentioned in this [Critical Insight Article](https://pubs.acs.org/doi/full/10.1021/jasms.2c00218), I prefer replicate measurements to estimate uncertainty. Use at your own risk. For MetaUniDec, it will report the Mean Error as the weighted standard deviation between different spectra, which is an easy way to calculate the uncertainty from replicate measurements!
 
+If you want to go back to the previous display, simply right click and select "Hide Uncertainties".
+
 ![image](https://user-images.githubusercontent.com/15263033/220997613-08ab6988-9319-40e8-bd4a-386cff6baafd.png)
 
 # Color Peaks
+
+A new feature in Version 6, you can now color all or select peaks to match the color in the table. The width of the coloring can be controlled by the integration range, see [Peak Selection and Plotting](https://github.com/michaelmarty/UniDec/wiki/Peak-Selection-and-Plotting#adjusting-the-peak-displays). 
+
+![image](https://user-images.githubusercontent.com/15263033/220999593-23512321-bbde-4f35-be1c-811bfa553621.png)
 
 # Copy Out
 
