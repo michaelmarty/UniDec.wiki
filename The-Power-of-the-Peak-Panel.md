@@ -24,6 +24,16 @@ There are a handful of tools that let you select a peak and label something abou
 
 # Centroid and Uncertainty
 
+To understand the potential uncertainties in your data, right click on any peak and select "Centroid and Uncertainty". You will see the values change to look like this. There are three new columns. For more on these, see this [Critical Insight Article](https://pubs.acs.org/doi/full/10.1021/jasms.2c00218).
+
+* Centroid: Gives the center of mass for the peak. It cuts off everything outside of the FWHM, so it really only considers the centroid of the center of the peak.
+* FWHM: The full-width at half-max of the peak measured from the deconvolved mass distribution.
+* Mean Error: The weighted standard deviation (weighted by the intensity of each charge state) of the apex mass for each charge state. Basically, UniDec will calculate the peak mass for each charge state and take the weighted standard deviation of these masses. Any peaks below a 1% threshold for the charge state distribution are cut off. 
+
+Note, as mentioned in this [Critical Insight Article](https://pubs.acs.org/doi/full/10.1021/jasms.2c00218), I prefer replicate measurements to estimate uncertainty. Use at your own risk. For MetaUniDec, it will report the Mean Error as the weighted standard deviation between different spectra, which is an easy way to calculate the uncertainty from replicate measurements!
+
+![image](https://user-images.githubusercontent.com/15263033/220997613-08ab6988-9319-40e8-bd4a-386cff6baafd.png)
+
 # Color Peaks
 
 # Copy Out
