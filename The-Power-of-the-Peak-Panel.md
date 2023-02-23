@@ -44,5 +44,12 @@ A new feature in Version 6, you can now color all or select peaks to match the c
 
 # Copy Out
 
+UniDec is constantly writing the _peaks.txt file with basic information about the peaks. If you'd like to just quickly copy this into a spreadsheet or something, you can right click and select "Copy All Basic". This will copy the key peak info to the clipboard for pasting.
+
+You can also do "Copy All Full", which will copy a range of peak data, some of which may not be populated yet. Here's an example. 
+
+![image](https://user-images.githubusercontent.com/15263033/221000646-52d66170-715e-402c-a048-6cff8215177b.png)
+
+Note, you can get this information and extra by clicking "Analysis > Export Peak Parameters and Data" and looking for the _peakparam.dat file. You can find more info about that [in this link](https://github.com/michaelmarty/UniDec/wiki/What-Are-All-Those-File-Outputs-and-How-Can-I-Export-My-Data). 
 
 
