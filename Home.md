@@ -41,6 +41,7 @@ These pages will describe the main features for UniDec. More are coming.
 ## Peaks and Plotting
 
 * [Peak Selection and Plotting](https://github.com/michaelmarty/UniDec/wiki/Peak-Selection-and-Plotting)
+* [The Peak Panel](https://github.com/michaelmarty/UniDec/wiki/The-Power-of-the-Peak-Panel)
 
 # More Info 
 
