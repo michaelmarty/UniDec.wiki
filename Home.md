@@ -49,7 +49,7 @@ Check out our pages on:
 * [What are those file outputs and how can I export my data?](https://github.com/michaelmarty/UniDec/wiki/What-Are-All-Those-File-Outputs-and-How-Can-I-Export-My-Data)
 *  [Installing the Source Code](https://github.com/michaelmarty/UniDec/wiki/Installing-the-UniDec-Source-Code)
 *  [Hidden Features](https://github.com/michaelmarty/UniDec/wiki/Hidden-Features)
-*  [Advanced Analysis Tools](https://github.com/michaelmarty/UniDec/wiki/Advanced-Features)
+*  [Advanced Analysis Tools](https://github.com/michaelmarty/UniDec/wiki/Advanced-Analysis-Features)
 *  [Tips and Tricks](https://github.com/michaelmarty/UniDec/wiki/Tips-and-Tricks)
 *  [Using MetaUniDec for Chromatograms](https://github.com/michaelmarty/UniDec/wiki/Using-MetaUniDec-to-Analyze-Chromatograms) 
 * [Frequently Asked Questions](https://github.com/michaelmarty/UniDec/wiki/Frequently-Asked-Questions)
