@@ -10,7 +10,7 @@ After you select peaks, the peak panel is populated with each peak that is detec
 
 The name, markers, and colors are populated automatically, and each can be adjusted. You can set the automatic color map in the [Additional Plotting Parameters](https://github.com/michaelmarty/UniDec/wiki/Peak-Selection-and-Plotting) tab. To manually adjust the color, right click on a peak and select "Color Select". You can also select "Marker Select" to choose a different marker or select "Rename Peak" to rename the peak.
 
-You can also assign the names using the "Tools > Oligomer and Mass Tools". After you have matched the peaks in that window and clicked "Ok", it will update the names to match the matched assignments.  
+You can also assign the names using the "Tools > [Oligomer and Mass Tools](https://github.com/michaelmarty/UniDec/wiki/Advanced-Analysis-Features)". After you have matched the peaks in that window and clicked "Ok", it will update the names to match the matched assignments.  
 
 Finally, it is possible to "Color by Score", which colors the peaks based on their [DScore](https://pubs.acs.org/doi/10.1021/acs.analchem.9b05272) values. Green is good. 
 
