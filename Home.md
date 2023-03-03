@@ -24,6 +24,8 @@ Other videos are coming, so please stay tuned and let us know if you have sugges
 I'm working on a series of videos to teach Python programming. I'll post them here as they become available.
 
 * [Lesson 0.0: Setting up Python from Scratch](https://youtu.be/BLaoo1S3ImU)
+* [Lesson 0.1: Loading Data Into Python](https://youtu.be/vpbdUQp8m0U)
+* [Lesson 0.2: Plotting a Spectrum](https://youtu.be/88m4a9CEeBY)
 
 Check back for more videos, and let me know if you like these. 
 
