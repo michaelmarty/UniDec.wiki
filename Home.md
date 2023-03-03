@@ -5,6 +5,8 @@ Some info on file types, installation, licensing, change logs, and usage is on t
 
 # Videos
 
+## UniDec Videos
+
 For a beginner video tutorial, check out: [https://www.youtube.com/watch?v=e33JxgY6CJY](https://www.youtube.com/watch?v=e33JxgY6CJY)
 
 For more advanced tutorials check out our tutorial videos on:
@@ -17,6 +19,13 @@ For more advanced tutorials check out our tutorial videos on:
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
+## Mass Spec Coding Club
+
+I'm working on a series of videos to teach Python programming. I'll post them here as they become available.
+
+* [Lesson 0.0: Setting up Python from Scratch](https://youtu.be/BLaoo1S3ImU)
+
+Check back for more videos, and let me know if you like these. 
 
 # Protocol Article
 
