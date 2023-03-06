@@ -26,6 +26,7 @@ I'm working on a series of videos to teach Python programming. I'll post them he
 * [Lesson 0.0: Setting up Python from Scratch](https://youtu.be/BLaoo1S3ImU)
 * [Lesson 0.1: Loading Data Into Python](https://youtu.be/vpbdUQp8m0U)
 * [Lesson 0.2: Plotting a Spectrum](https://youtu.be/88m4a9CEeBY)
+* [Lesson 0.3: Too Fast, Go Back - Review and Background from Module 0](https://youtu.be/V6alRhace2A)
 
 Check back for more videos, and let me know if you like these. 
 
