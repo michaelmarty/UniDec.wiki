@@ -16,6 +16,7 @@ For more advanced tutorials check out our tutorial videos on:
 * [Intro to Deconvolution Parameters](https://youtu.be/vFZpJuVhHT0)
 * [How UniDec works and Quick Controls](https://youtu.be/j7b8yU1Sn44)
 * [UniDecCD: Deconvolution of CD-MS Data](https://youtu.be/qho7YM6sHhs)
+* [UPP: UniDec Processing Pipeline](https://youtu.be/dVoG6Gew27g)
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
