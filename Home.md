@@ -121,3 +121,7 @@ Kostelic, M.M.; Zak, C.K.; Liu, Y.; Chen, V.; Wu, Z.; Sivinski, J.; Chapman, E.;
 * A Discussion of the Fundamentals in Error and Uncertainty Calculation
 
 Marty, M.T. "[Fundamentals: How Do We Calculate Mass, Error, and Uncertainty in Native Mass Spectrometry?](https://pubs.acs.org/doi/full/10.1021/jasms.2c00218)" J. Am. Soc. Mass. Spectr. 2022, DOI: 10.1021/jasms.1022c00218. [Open Access Link](https://par.nsf.gov/biblio/10397852-fundamentals-how-do-we-calculate-mass-error-uncertainty-native-mass-spectrometry)
+
+* The UniDec Processing Pipeline (UPP)
+
+Phung, W.; Bakalarski, C.; Hinkle, T.; Sandoval, W.; Marty, M.T. “[The UniDec Processing Pipeline for Rapid Analysis of Biotherapeutic Mass Spectrometry Data.](https://chemrxiv.org/engage/chemrxiv/article-details/649f57926e1c4c986b9bf86f)” Anal. Chem. 2023, Provisionally Accepted. 
