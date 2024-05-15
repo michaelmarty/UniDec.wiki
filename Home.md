@@ -124,4 +124,9 @@ Marty, M.T. "[Fundamentals: How Do We Calculate Mass, Error, and Uncertainty in 
 
 * The UniDec Processing Pipeline (UPP)
 
-Phung, W.; Bakalarski, C.; Hinkle, T.; Sandoval, W.; Marty, M.T. “[The UniDec Processing Pipeline for Rapid Analysis of Biotherapeutic Mass Spectrometry Data.](https://chemrxiv.org/engage/chemrxiv/article-details/649f57926e1c4c986b9bf86f)” Anal. Chem. 2023, Provisionally Accepted. 
+Phung, W.; Bakalarski, C.; Hinkle, T.; Sandoval, W.; Marty, M.T. “[The UniDec Processing Pipeline for Rapid Analysis of Biotherapeutic Mass Spectrometry Data.](https://pubs.acs.org/doi/10.1021/acs.analchem.3c02010)” Anal. Chem. 2023, 95, 11491-11498. DOI: 10.1021/acs.analchem.3c02010. [Open Access Link](https://chemrxiv.org/engage/chemrxiv/article-details/649f57926e1c4c986b9bf86f)
+
+* Imaging with MetaUniDec
+
+Hale, O. J.; Cooper, H. J.; Marty, M. T. "[High-Throughput Deconvolution of Native Protein Mass Spectrometry Imaging Data Sets for Mass Domain Analysis.](https://pubs.acs.org/doi/10.1021/acs.analchem.3c02616)" Anal Chem 2023, 95, 14009-14015. DOI: 10.1021/acs.analchem.3c02616
+
