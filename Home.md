@@ -130,3 +130,7 @@ Phung, W.; Bakalarski, C.; Hinkle, T.; Sandoval, W.; Marty, M.T. “[The UniDec 
 
 Hale, O. J.; Cooper, H. J.; Marty, M. T. "[High-Throughput Deconvolution of Native Protein Mass Spectrometry Imaging Data Sets for Mass Domain Analysis.](https://pubs.acs.org/doi/10.1021/acs.analchem.3c02616)" Anal Chem 2023, 95, 14009-14015. DOI: 10.1021/acs.analchem.3c02616
 
+* UniChromCD
+
+[https://chemrxiv.org/engage/chemrxiv/article-details/6658c231418a5379b0b0a6d5](https://chemrxiv.org/engage/chemrxiv/article-details/6658c231418a5379b0b0a6d5)
+
