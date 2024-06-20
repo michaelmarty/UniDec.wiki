@@ -18,6 +18,7 @@ For more advanced tutorials check out our tutorial videos on:
 * [UniDecCD: Deconvolution of CD-MS Data](https://youtu.be/qho7YM6sHhs)
 * [UniDecCD: Calibration](https://youtu.be/lL7EdkFKW9o)
 * [UPP: UniDec Processing Pipeline](https://youtu.be/dVoG6Gew27g)
+* [UniChromCD: Demultiplexing HT-SEC-CD-MS Data](https://youtu.be/exrAdR-0iHs)
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
