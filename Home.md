@@ -19,6 +19,7 @@ For more advanced tutorials check out our tutorial videos on:
 * [UniDecCD: Calibration](https://youtu.be/lL7EdkFKW9o)
 * [UPP: UniDec Processing Pipeline](https://youtu.be/dVoG6Gew27g)
 * [UniChromCD: Demultiplexing HT-SEC-CD-MS Data](https://youtu.be/exrAdR-0iHs)
+* [IsoDec Tutorial 1: Analyzing Individual Spectra](https://youtu.be/aOR37-j28NI)
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
