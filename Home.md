@@ -21,7 +21,9 @@ For more advanced tutorials check out our tutorial videos on:
 * [UniChromCD: Demultiplexing HT-SEC-CD-MS Data](https://youtu.be/exrAdR-0iHs)
 * [IsoDec Tutorial 1: Analyzing Individual Spectra](https://youtu.be/aOR37-j28NI)
 * [IsoDec Tutorial 2: Analyzing LC-MS data in the UniDec GUI and searching with TopPIC](https://youtu.be/OTQbplEezLQ)
-* [IsoDec Tutorial 3: IsoDec Tutorial 3: Using IsoDec in MetaMorpheus](https://youtu.be/56OZJph48BU?si=V6RS7BZie29j7SfF) 
+* [IsoDec Tutorial 3: Using IsoDec in MetaMorpheus](https://youtu.be/56OZJph48BU?si=V6RS7BZie29j7SfF) 
+* [IsoDec Tutorial 4: Scripting Single Spectra and Key Structures](https://youtu.be/NNVWPniZkmI)
+* [IsoDec Tutorial 5: Scripting LC-MS Data and Multiple Files](https://youtu.be/PtZV-YTp_r4)
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
