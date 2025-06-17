@@ -1,3 +1,5 @@
+This is a table of parameter names in Python and C with their corresponding GUI label and a brief description. I used AI to help with generating the shell but then went through it and did manual annotation. There may be parameters missing here. I did my best to check everything, but I may have made mistakes. In particular, I know there are some parameters that get reused by the various modes (IM, CD, IsoDec), and I'm sorry about that. I'll try at some point to go through and catch those. Please reach out if you find issues. Thanks!
+
 | Python Name         | C Name             | GUI Label        | Description                                               |
 |---------------------|--------------------|------------------|-----------------------------------------------------------|
 | version             | version            | N/A              | UniDec version number                                     |
@@ -47,47 +49,47 @@
 | noiseflag           | noiseflag          | Report Multiple Monoisos     | Actually not sure what this does... It got repurposed in IsoDec for Report Multiple Monoisotopic peaks.       |
 | linflag             | linflag            | Choice box below Bin Every | Defines linearization process. 0=constant m/z (integration, mzbins sets spacing between points), 1=constant resolution (integration, mzbins sets spacing for first two points, but other points are spaced to keep resolution constant with that), 2=nonlinear (mzbins sets number of points to average together), 3=Linear Interpolated (similar to 0 but interpolated), 4=Linear Resolution Interpolated (similar to 1 but interpolated)    |
 | cmap                | cmap               | 2D Color Map         | Colormap for 2D plots                                        |
-| peakcmap            | peakcmap           | Peak Color Map    | Colormap for peaks                                        |
-| spectracmap         | spectracmap        | Spectrum Colormap | Colormap for spectra                                      |
-| publicationmode     | publicationmode    | Publication Mode | Publication mode flag                                     |
-| isotopemode         | isotopemode        | Isotope Mode     | Isotope mode                                              |
-| peaknorm            | peaknorm           | Normalize Peaks  | Peak normalization flag                                   |
-| datanorm            | datanorm           | Normalize Data   | Data normalization flag                                   |
-| baselineflag        | baselineflag       | Baseline Subtraction | Baseline subtraction flag                             |
-| orbimode            | orbimode           | Orbitrap Mode    | Orbitrap mode flag                                        |
-| avgpeakmasses       | Avg Peak Masses    | Average Peak Masses | Average peak masses flag                              |
-| selection_type      | Selection type     | Selection Type   | Selection type                                            |
-| filterwidth         | filterwidth        | Filter Width     | Filter width                                              |
-| zerolog             | zerolog            | Zero Log Value   | Zero log value                                            |
-| doubledec           | doubledec          | Double Deconvolution | Double deconvolution flag                             |
-| kernel              | kernel             | Kernel           | Kernel type                                               |
-| CDslope             | CDslope            | CDMS Slope       | CDMS slope                                                |
-| CDzbins             | CDzbins            | CDMS z Bins      | CDMS z bins                                               |
-| CDres               | CDres              | CDMS Resolution  | CDMS resolution                                           |
-| CDScanStart         | CDScanStart        | CDMS Scan Start  | CDMS scan start                                           |
-| CDScanEnd           | CDScanEnd          | CDMS Scan End    | CDMS scan end                                             |
-| CDprethresh         | CDprethresh        | CDMS Pre-threshold | CDMS pre-threshold                                     |
-| HTksmooth           | HTksmooth          | HT Smoothing     | Hadamard transform smoothing                              |
-| CDScanCompress      | CDScanCompress     | CDMS Scan Compression | CDMS scan compression                                |
+| peakcmap            | peakcmap           | Peak Color Map    | Colormap for peaks as they are chosen.                                        |
+| spectracmap         | spectracmap        | Spectrum Colormap | Colormap for spectra in UniChrom and MetaUniDec.                      |
+| publicationmode     | publicationmode    | Publication Mode | Publication mode flag to clean up plots.                                     |
+| isotopemode         | isotopemode        | Isotopes: choice box    | Isotope mode. 0=Off, 1=Monoisotopic masses, 2=Average masses. Do not recommend with IsoDec now out. Will be removed soon. A better solution has always been to set molig and msig to 1, which does better anyway.  |
+| peaknorm            | peaknorm           | Peak Normalization  | Peak normalization flag. 0=None, 1=Max, 2=Total                      |
+| datanorm            | datanorm           | Normalize Data   | Data normalization flag, 1=Normalize to 1.                                   |
+| baselineflag        | baselineflag       | N/A | Baseline subtraction flag? Not sure this is actually used...                             |
+| orbimode            | orbimode           | Charge Scaling    | For Orbitrap and FTICR detectors, the intensity is actually proportional to number of charges and not number of ions. When set to 1, this divides each intensity by the charge state to get data in number of ions.   |
+| avgpeakmasses       | Avg Peak Masses    | Average Mass | IsoDec flag to use average mass (1) vs. monoisotopic (0).           |
+| selection_type      | Selection type     | IsoDec Deconvolution Type Choice Box   | Type of IsoDec data used. Peptide vs Rna vs None        |
+| filterwidth         | filterwidth        | IsoDec Match Tolerance (ppm)     | IsoDec PPM match tolerance                                              |
+| zerolog             | zerolog            | Experimental Parameters   | For smoothing in log space, you need to define a value for 0, which is normally undefined. Default is -12. Not sure there is any benefit in changing this.              |
+| doubledec           | doubledec          | Double Deconvolution | Double deconvolution flag to turn on DoubleDec                            |
+| kernel              | kernel             | Open Kernel File          | Text file of DoubleDec kernel template. See more about DoubleDec in Rhodopsin paper. |
+| CDslope             | CDslope            | CDMS Slope       | CDMS slope to intensity calibration                                                |
+| CDzbins             | CDzbins            | CDMS Charge Bin Size      | CDMS bin size for charge histograms.                               |
+| CDres               | CDres              | CDMS Charge Filtering Width  | CDMS Setting for whether to use filtering of nearby m/z values in the same scan. This is the m/z distance restraint used.|
+| CDScanStart         | CDScanStart        | CDMS Scan Start  | CDMS first scan to use                                           |
+| CDScanEnd           | CDScanEnd          | CDMS Scan End    | CDMS last scan to use                                             |
+| CDprethresh         | CDprethresh        | CDMS Import Threshold | CDMS Threshold used to remove low-intensity ions before importing them. Helps avoid memory crashes with large CD-MS data sets.                  |
+| HTksmooth           | HTksmooth          | HT Smoothing     | Hadamard transform smoothing of the EIC/TICs               |
+| CDScanCompress      | CDScanCompress     | CDMS Scan Compression | UniChromCD scan compression. Averages N Scans together.                  |
 | HTmaxscans          | HTmaxscans         | HT Max Scans     | Hadamard transform max scans                              |
-| HToutputlb          | HToutlb            | HT Output Lower Bound | Hadamard transform output lower bound                 |
-| HToutputub          | HToutub            | HT Output Upper Bound | Hadamard transform output upper bound                 |
+| HToutputlb          | HToutlb            | HT DM Time Range | Hadamard transform time lower bound                 |
+| HToutputub          | HToutub            | HT DM Time Range | Hadamard transform time upper bound                 |
 | HTtimepad           | HTtimepad          | HT Time Padding  | Hadamard transform time padding                           |
-| HTanalysistime      | HTanalysistime     | HT Analysis Time | Hadamard transform analysis time                          |
-| HTxaxis             | HTxaxis            | HT X-Axis        | Hadamard transform x-axis                                 |
-| HTcycleindex        | HTcycleindex       | HT Cycle Index   | Hadamard transform cycle index                            |
-| HTcycletime         | HTcylctime         | HT Cycle Time    | Hadamard transform cycle time                             |
+| HTanalysistime      | HTanalysistime     | HT Analysis Time | Hadamard transform total analysis time                          |
+| HTxaxis             | HTxaxis            | N/A        | Hadamard transform x-axis label (s vs. min)                                |
+| HTcycleindex        | HTcycleindex       | N/A   | Hadamard transform cycle index                            |
+| HTcycletime         | HTcylctime         | HT Cycle Length | Hadamard transform cycle time                             |
 | HTtimeshift         | HTtimeshift        | HT Time Shift    | Hadamard transform time shift                             |
-| htbit               | htbit              | HT Bit           | Hadamard transform bit                                    |
-| FTstart             | FTstart            | FT Start         | FT start                                                  |
-| FTend               | FTend              | FT End           | FT end                                                    |
+| htbit               | htbit              | HT Sequence Bit           | Hadamard transform bit. Negative means reversed and S means shifted.   |
+| FTstart             | FTstart            | FT Start (Hz)        | FT sweep start frequency                                                 |
+| FTend               | FTend              | FT End (Hz)           | FT sweep end requency                                                   |
 | FTflatten           | FTflatten          | FT Flatten       | FT flatten flag                                           |
 | FTapodize           | FTapodize          | FT Apodize       | FT apodize flag                                           |
-| demultiplexmode     | demultiplexmode    | Demultiplex Mode | Demultiplexing mode                                       |
-| FTsmooth            | FTsmooth           | FT Smoothing     | FT smoothing parameter                                    |
-| HTmaskn             | HTmaskn            | HT Mask N        | Hadamard transform mask n                                 |
-| HTwin               | HTwin              | HT Window        | Hadamard transform window                                 |
-| csig                | csig               | CCS Sigma        | CCS sigma                                                 |
-| smoothdt            | smoothdt           | DT Smoothing     | Smoothing for drift time                                  |
-| subbufdt            | subbufdt           | DT Subtraction Buffer | Subtraction buffer for drift time                     |
-| centroided          | centroided         | Centroided       | Centroided flag                                           |
+| demultiplexmode     | demultiplexmode    | Demultiplex Mode | Demultiplexing mode, HT, mHT (masked), FT, aFT (absorption mode)          |
+| FTsmooth            | FTsmooth           | FT Post Smoothing     | FT smoothing parameter applied after FT                           |
+| HTmaskn             | HTmaskn            | HT mHT Iterations        | Number of iterations of masking performed                                |
+| HTwin               | HTwin              | HT mHT Masks/Iter | Number of masks used per iteration on mHT                                 |
+| csig                | csig               | CCS Smooth Width/Cosine Score Threshold/Charge Spread (FWHM)| CCS smooth width in Ion Mobility mode. Reused by IsoDec for Cosine Score Threshold. Reused for charge FWHM in CD-MS mode. |
+| smoothdt            | smoothdt           | CD or IM: Gaussian Smoothing     | Gaussian Smoothing for second dimension (either charge or drift time)                                  |
+| subbufdt            | subbufdt           | CD or IM: Baseline Subtraction | Subtraction buffer for drift time or charge dimension in CD-MS                     |
+| centroided          | centroided         | Data is Centroided       | Flag in IsoDec indicating data is centroided                   |
