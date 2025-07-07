@@ -27,6 +27,8 @@ For more advanced tutorials check out our tutorial videos on:
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
+If you are in a country with limited YouTube access, Mowei has posted the videos to [Bilibili at this link](https://www.bilibili.com/list/1059796076/?sid=4781875&spm_id_from=333.1387.0.0).
+
 ## Mass Spec Coding Club
 
 I'm working on a series of videos to teach Python programming. I'll post them here as they become available.
