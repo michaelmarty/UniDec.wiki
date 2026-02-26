@@ -141,7 +141,9 @@ Hale, O. J.; Cooper, H. J.; Marty, M. T. "[High-Throughput Deconvolution of Nati
 
 * UniChromCD
 
-[https://chemrxiv.org/engage/chemrxiv/article-details/6658c231418a5379b0b0a6d5](https://chemrxiv.org/engage/chemrxiv/article-details/6658c231418a5379b0b0a6d5)
+Sanders, J.D.; Owen, O.N.; Tran, B.H., Juetten, K.J.; Marty, M.T. “[UniChromCD for Demultiplexing Time-resolved Charge Detection- Mass Spectrometry Data](https://pubs.acs.org/doi/full/10.1021/acs.analchem.4c03250)” Anal. Chem. 2024, 96, 15014-15022.
 
-[https://chemrxiv.org/engage/chemrxiv/article-details/66720f9a5101a2ffa8e7bbaa](https://chemrxiv.org/engage/chemrxiv/article-details/66720f9a5101a2ffa8e7bbaa)
+* IsoDec
+
+Pavek, J.G.; Bollis, N.E.; Grimes, J.; Shortreed, M.R.; Smith, L.M.; Marty, M.T. “[A Fast Neural Network for Isotopic Charge State Assignment](https://pubs.acs.org/doi/full/10.1021/jacs.5c03162)” J. Am. Chem. Soc. 2025, DOI: 10.1021/jacs.5c03162.
 
