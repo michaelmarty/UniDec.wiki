@@ -20,7 +20,7 @@ Also, you can use _alt + middle click_ to manually set the x-axis and _shift + m
 
 You can also use _ctrl + middle click_ to adjust the plotting defaults. See [Matplotlib rcParams for options](https://matplotlib.org/api/matplotlib_configuration_api.html#matplotlib.RcParams). NOTE: You will need to replot for the changes to take effect.
 
-Finally, _space + middle click_ on 1D plots will label the most abundant peaks on each zoom.
+Finally, _space + middle click_ on 1D plots will label the most abundant peaks on each zoom. This can also be activated by Alt + Right Click.
 
 **Right Click on Mass Spectrum Plot**
 
