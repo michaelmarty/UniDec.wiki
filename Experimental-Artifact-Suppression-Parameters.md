@@ -16,7 +16,7 @@ In the Additional Deconvolution Parameters controls in regular UniDec, there are
 
 # The longer story
 
-This seems pretty simple and it is. A few people have suggested things like this to me over the years. You may ask why I never tried this. Actually, I did in the very beginning. However, it didn't work very well. Here are the key differences.
+This seems pretty simple and it is. A few people have suggested things like this to me over the years. You may ask why I never tried this. Actually, I did in the very beginning (2015 to be specific). However, it didn't work very well. Here are the key differences.
 
 First, it was placed at the end of the iteration loop rather than the beginning. See the original loop below:
 
@@ -95,5 +95,209 @@ else{
   }
   }
 ```
+
+Interestingly, you'll note that I tried it at the beginning of the loop, and it didn't seem to help. Also, when I tried moving the new code to the bottom of the loop to match this more closely, it gave fairly similar (only slightly worse) results. So, I don't think placement matters.
+
+Another potential difference was that I had used much harsher smashing. If you notice below, the code for Suppression_Total is nearly identical to a Top N of 1. However, this not only zeroed out the intensity of that point, but it also flipped the boolean array (barr) to 0, which prevented that peak from ever coming back again. Our new code doesn't do this, so the rest of the algorithm can override the suggestions of the artifact suppression if it wants. 
+
+```
+
+void Suppression_Harmonic(double *blur, double *newblur, char *barr, int *ztab, int lengthmz, int numz,int killflag)
+{
+	deepcopy(newblur, blur, lengthmz*numz);
+	int zmax = ztab[numz - 1];
+	int zmin = ztab[0];
+	int end = (zmax / 2)-zmin;	
+	#pragma omp parallel for schedule(dynamic)
+	for (int i = 0; i < lengthmz; i++)
+	{
+		for (int j = 0; j < end; j++)
+		{
+			if(barr[index2D(numz, i, j)] == 1)
+			{
+				int j2 = 2 * j + zmin;
+				double val = blur[index2D(numz, i, j)];
+				double val2 = blur[index2D(numz, i, j2)];
+				if (val > val2){ newblur[index2D(numz, i, j2)] = 0; if (killflag == 1){ barr[index2D(numz, i, j2)] = 0.0; } }
+				if (val < val2){ newblur[index2D(numz, i, j)] = 0; if (killflag == 1){ barr[index2D(numz, i, j)] = 0.0; } }
+			}
+		}
+	}
+	memcpy(blur, newblur, lengthmz*numz*sizeof(double));
+}
+
+void Suppression_Satellite(double *blur, double *newblur, char *barr, int lengthmz, int numz,int killflag)
+{
+	deepcopy(newblur, blur, lengthmz*numz);
+	#pragma omp parallel for schedule(dynamic)
+	for (int i = 0; i < lengthmz; i++)
+	{
+		for (int j = 2; j < numz; j++)
+		{
+			if (barr[index2D(numz, i, j)] == 1)
+			{
+				int j2 = j-1;
+				int j3 = j - 2;
+				double val = blur[index2D(numz, i, j)];
+				double val2 = blur[index2D(numz, i, j2)];
+				double val3 = blur[index2D(numz, i, j3)];
+				if (val > val2 && val>val3){
+					newblur[index2D(numz, i, j2)] = 0; 
+					newblur[index2D(numz, i, j3)] = 0; 
+					if (killflag == 1){ barr[index2D(numz, i, j2)] = 0.0; barr[index2D(numz, i, j3)] = 0.0; } 
+				}
+				if (val2 > val && val2>val3){ 
+					newblur[index2D(numz, i, j)] = 0; 
+					newblur[index2D(numz, i, j3)] = 0; 
+					if (killflag == 1){ barr[index2D(numz, i, j)] = 0.0; barr[index2D(numz, i, j3)] = 0.0; }
+				}
+				if (val3 > val && val3>val2){ 
+					newblur[index2D(numz, i, j)] = 0; 
+					newblur[index2D(numz, i, j2)] = 0; 
+					if (killflag == 1){ barr[index2D(numz, i, j2)] = 0.0; barr[index2D(numz, i, j)] = 0.0; }
+				}
+			}
+		}
+	}
+	memcpy(blur, newblur, lengthmz*numz*sizeof(double));
+}
+
+void Suppression_Total(double *blur, double *newblur, char *barr,int lengthmz, int numz,int killflag)
+{
+	deepcopy(newblur, blur, lengthmz*numz);
+    #pragma omp parallel for schedule(dynamic)
+	for (int i = 0; i < lengthmz; i++)
+	{
+		double maxval = 0;
+		for (int j = 0; j < numz; j++)
+		{	
+			double val = blur[index2D(numz, i, j)];
+			if (val > maxval){ maxval = val; }
+		}
+		for (int j = 0; j < numz; j++)
+		{
+			if (blur[index2D(numz, i, j)] <maxval)
+			{
+				newblur[index2D(numz, i, j)] = 0;
+				if (killflag == 1){ barr[index2D(numz, i, j)] = 0.0; }
+			}
+		}
+	}
+	memcpy(blur, newblur, lengthmz*numz*sizeof(double));
+}
+
+void Suppression_Ultimate(double *blur, double *newblur,char *barr, int * starttab,int * endtab, double * dataMZ, int lengthmz, int numz,double fwhm,int killflag)
+{
+	deepcopy(newblur, blur, lengthmz*numz);
+	#pragma omp parallel for schedule(dynamic)
+	for (int i = 0; i < lengthmz; i++)
+	{	
+		double maxval = 0;
+		double mztop = dataMZ[i];
+		for (int k = starttab[i]; k <= endtab[i]; k++)
+		{
+			if (fabs(dataMZ[k] - mztop) <= fwhm)
+			{
+				for (int j = 0; j < numz; j++)
+				{
+					double val = blur[index2D(numz, k, j)];
+					if (val > maxval){ maxval = val; }
+				}
+			}
+		}
+		for (int k = starttab[i]; k <= endtab[i]; k++)
+		{
+			if (fabs(dataMZ[k] - mztop) <=fwhm)
+			{
+				for (int j = 0; j < numz; j++)
+				{
+					if (blur[index2D(numz, k, j)] < maxval)
+					{
+						newblur[index2D(numz, k, j)] = 0;
+						if (killflag == 1){ barr[index2D(numz, k, j)] = 0.0; }
+					}
+				}
+			}
+		}
+	}
+	memcpy(blur, newblur, lengthmz*numz*sizeof(double));
+}
+
+
+void Suppression_Isotope(double *blur, double *newblur, char * barr, int *isotopepos, int lengthmz, int numz, int isolength,int num,int killflag)
+{
+	deepcopy(newblur, blur, lengthmz*numz);
+	#pragma omp parallel for schedule(dynamic)
+	for (int i = 0; i < lengthmz; i++)
+	{
+		double maxval = 0;
+		for (int j = 0; j < numz; j++)
+		{
+			if (barr[index2D(numz, i, j)] == 1)
+			{
+				
+				int pos = isotopepos[index3D(numz, isolength, i, j, num)];
+				for (int k = i; k < pos; k++)
+				{
+					double val = blur[index2D(numz, k, j)];
+					if (val > maxval){ maxval = val; }
+				}
+			}
+
+		}
+		for (int j = 0; j < numz; j++)
+		{
+			if (barr[index2D(numz, i, j)] == 1)
+			{
+				int pos = isotopepos[index3D(numz, isolength, i, j, num)];
+				for (int k = i; k < pos; k++)
+				{
+					if (blur[index2D(numz, k, j)] < maxval){
+						newblur[index2D(numz, k, j)] = 0.0; 
+						if (killflag == 1){ barr[index2D(numz, k, j)] = 0.0;}
+					}
+				}
+			}
+			
+		}
+	}
+	
+	memcpy(blur, newblur, lengthmz*numz*sizeof(double));
+}
+
+void Suppression(double *newblur, double *blur, char *barr, int * nztab, int * starttab, int * endtab, int * isotopepos, double * dataMZ, int lengthmz, int isolength, Config config,int killflag)
+{
+	double width;
+	int number = 5;
+	if (killflag == 1){ printf("Suppressing\n"); }
+	switch (config.suppression){
+	case 1:
+		Suppression_Harmonic(newblur, blur, barr, nztab, lengthmz, config.numz,killflag);
+		break;
+	case 2:
+		Suppression_Satellite(newblur, blur, barr, lengthmz, config.numz,killflag);
+		break;
+	case 3:
+		Suppression_Harmonic(newblur, blur, barr, nztab, lengthmz, config.numz,killflag);
+		Suppression_Satellite(newblur, blur, barr, lengthmz, config.numz,killflag);
+		break;
+	case 4:
+		Suppression_Total(newblur, blur, barr,lengthmz, config.numz,killflag);
+		break;
+	case 5:
+		if (config.psfun == 0){ width = config.mzsig*2.35482/2.; }
+		else{ width = config.mzsig/2.; }
+		Suppression_Ultimate(newblur, blur, barr,starttab, endtab, dataMZ, lengthmz, config.numz, width,killflag);
+		break;
+	case 6:
+		if (isolength > number)
+		{
+			Suppression_Isotope(newblur, blur, barr, isotopepos, lengthmz, config.numz, isolength, number,killflag);
+		}
+		break;
+	}
+}
+```
+
 
 
