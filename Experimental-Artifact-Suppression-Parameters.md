@@ -302,4 +302,6 @@ void Suppression(double *newblur, double *blur, char *barr, int * nztab, int * s
 
 In fact, that Suppression_Total code works great and is identical to the Top N when set to 1. What changed in the last 11 years to make this approach viable? The answer is in the Point Smoothing option that was added back in early 2019 with version 3.1. It turns out that the combination of peak smoothing with artifact suppression is the magic bullet to smooth out issues (pun intended) and make things look nice. This is definitely a case where the idea first released in 2015 was sound, but it needed some other pieces to fall into place before it worked well. 
 
+Interestingly, the point smoothing idea is pretty much directly taken from the original Bayesian algorithm, just out of order a bit, and is related to the Suppression Ultimate feature above, which tried to account for neighboring m/z points. However, the Suppression Ultimate tried to zero out neighboring points, leaving only one in the middle, whereas the point smoothing tries to make them all agree.  
+
 Let me know how it works for you. I'll probably streamline the parameters a bit, but I wanted to get something out there with maximal control for people to play with. If you've read this far, drop me an email because I want to I'm not sure anyone will ever do that :)
