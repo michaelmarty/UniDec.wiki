@@ -98,7 +98,9 @@ else{
 
 Interestingly, you'll note that I tried it at the beginning of the loop, and it didn't seem to help. Also, when I tried moving the new code to the bottom of the loop to match this more closely, it gave fairly similar (only slightly worse) results. So, I don't think placement matters.
 
-Another potential difference was that I had used much harsher smashing. If you notice below, the code for Suppression_Total is nearly identical to a Top N of 1. However, this not only zeroed out the intensity of that point, but it also flipped the boolean array (barr) to 0, which prevented that peak from ever coming back again. Our new code doesn't do this, so the rest of the algorithm can override the suggestions of the artifact suppression if it wants. 
+Another potential difference was that I had used much harsher smashing. If you notice below, the code for Suppression_Total is nearly identical to a Top N of 1. However, this not only zeroed out the intensity of that point, but it also flipped the boolean array (barr) to 0 for that m/z and z pair, which prevented that assignment from ever coming back again. Our new code doesn't do this, so the rest of the algorithm can override the suggestions of the artifact suppression if it wants. 
+
+Here, I think it was a substantial difference. When I switched the code to also flip barr, it made things a lot worse for the new code. Lesson learned: don't kill potential assignments altogether. Zeroing them out helps (somehow more than just lowering their intensity), but make sure they can come back. Interestingly, it looks like I also tried this back in the day. There was a killflag to allow the barr part to be disengaged. For some reason, that's hard coded to 1 above, so it must have been that we tried it. I know for a fact we tried it because it's 0 in the hidden code at the beginning of the loop. So, why didn't that work??? Read on below to find out...
 
 ```
 void Suppression_Harmonic(double *blur, double *newblur, char *barr, int *ztab, int lengthmz, int numz,int killflag)
@@ -298,5 +300,4 @@ void Suppression(double *newblur, double *blur, char *barr, int * nztab, int * s
 }
 ```
 
-
-
+In fact, that Suppression_Total code works great and is identical to the Top N when set to 1. What changed in the last 11 years to make this approach viable? The answer is in the Point Smoothing option that was added back in early 2019 with version 3.1. It turns out that the combination of peak smoothing with artifact suppression is the magic bullet to smooth out issues (pun intended) and make things look nice. 
