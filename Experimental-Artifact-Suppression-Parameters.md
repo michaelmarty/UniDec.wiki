@@ -14,6 +14,84 @@ In the Additional Deconvolution Parameters controls in regular UniDec, there are
 
 
 
-# The longer story:
+# The longer story
+
+This seems pretty simple and it is. A few people have suggested things like this to me over the years. You may ask why I never tried this. Actually, I did in the very beginning. However, it didn't work very well. Here are the key differences.
+
+First, it was placed at the end of the iteration loop rather than the beginning. See the original loop below:
+
+`for(m=0;m<abs(config.numit);m++)
+  {
+//if (config.suppression!=0 &&m>0&& m%2==1&&off==0){
+//	Suppression(newblur, blur, barr,nztab,starttab,endtab,isotopepos,dataMZ,lengthmz,isolength,config,0);
+//}
+
+if (config.zsig >= 0){
+      blur_it_mean(lengthmz,
+            config.numz,
+            numclose,
+            closemzind,
+            closezzind,
+            newblur,
+            blur,
+	  barr);}
+else{
+          blur_it(lengthmz,
+            config.numz,
+            numclose,
+            closemzind,
+            closezzind,
+            closeval,
+            newblur,
+            blur,
+	  barr);
+      }
+  deconvolve_iteration_speedy(lengthmz, config.numz,maxlength,
+		  newblur, blur,barr, config.aggressiveflag, dataInt,
+		  config.damp,isolength, isotopepos, isotopeval, starttab, endtab, mzdist, config.speedyflag);
+  //Determine the metrics for conversion. Only do this every 10% to speed up.
+ if ((config.numit<10||m%10==0||m%10==1||m>0.9*config.numit)){
+	  double diff=0;
+	  double tot=0;
+	//#pragma omp parallel for private(i), schedule(dynamic), reduction(+:diff,tot)
+	  for(i=0;i<lengthmz*config.numz;i++)
+		{
+			if(barr[i]==1)
+				{
+				diff += pow((blur[i]-oldblur[i]), 2);
+				tot += blur[i];
+				}
+		}
+	  conv=(diff/tot);
+
+		printf("Iteration: %d Convergence: %f\n",m,conv);
+		if(conv<0.000001){
+			if(off==1&&config.numit>0){
+				if (config.suppression != 0){
+					Reconvolve(lengthmz, config.numz, maxlength, starttab, endtab, mzdist, blur, newblur, config.speedyflag);
+					memcpy(blur, newblur, lengthmz*config.numz*sizeof(double));
+					Suppression(newblur, blur, barr, nztab, starttab, endtab, isotopepos, dataMZ, lengthmz, isolength, config, 1);
+					config.suppression = 0;
+					m = 0;
+					off = 0;
+				}
+				else{
+					printf("\nConverged in %d iterations.\n\n",m);
+					break;
+				}
+			}
+			off=1;
+		}
+		memcpy(oldblur, blur, lengthmz*config.numz*sizeof(double));
+		if (m==config.numit-1&&config.suppression != 0){
+				Reconvolve(lengthmz, config.numz, maxlength, starttab, endtab, mzdist, blur, newblur, config.speedyflag);
+				memcpy(blur, newblur, lengthmz*config.numz*sizeof(double));
+				Suppression(newblur, blur, barr, nztab, starttab, endtab, isotopepos, dataMZ, lengthmz, isolength, config, 1);
+				config.suppression = 0;
+				m = 0;
+				off = 0;
+			}
+  }
+  }`
 
 
