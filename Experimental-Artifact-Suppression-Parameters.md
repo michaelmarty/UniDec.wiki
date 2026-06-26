@@ -101,7 +101,6 @@ Interestingly, you'll note that I tried it at the beginning of the loop, and it 
 Another potential difference was that I had used much harsher smashing. If you notice below, the code for Suppression_Total is nearly identical to a Top N of 1. However, this not only zeroed out the intensity of that point, but it also flipped the boolean array (barr) to 0, which prevented that peak from ever coming back again. Our new code doesn't do this, so the rest of the algorithm can override the suggestions of the artifact suppression if it wants. 
 
 ```
-
 void Suppression_Harmonic(double *blur, double *newblur, char *barr, int *ztab, int lengthmz, int numz,int killflag)
 {
 	deepcopy(newblur, blur, lengthmz*numz);
