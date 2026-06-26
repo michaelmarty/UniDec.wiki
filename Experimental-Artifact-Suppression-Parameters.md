@@ -1,4 +1,4 @@
-``# How to use new artifact suppression parameters
+# How to use new artifact suppression parameters
 
 I've added some new options to try to reign in artifacts. I'll give the fast how-to first and then the long explanation later.
 
