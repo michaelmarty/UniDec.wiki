@@ -63,6 +63,7 @@ These pages will describe the main features for UniDec. More are coming.
 * [How does UniDec work?](https://github.com/michaelmarty/UniDec/wiki/How-does-UniDec-work)
 * [Quick Controls](https://github.com/michaelmarty/UniDec/wiki/Quick-Controls)
 * [Advanced Deconvolution Parameters](https://github.com/michaelmarty/UniDec/wiki/Advanced-Deconvolution-Parameters)
+* [New Artifact Suppression Tools](https://github.com/michaelmarty/UniDec/wiki/Experimental-Artifact-Suppression-Parameters)
 
 ## Peaks and Plotting
 
