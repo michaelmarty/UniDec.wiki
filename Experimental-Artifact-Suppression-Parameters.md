@@ -20,7 +20,8 @@ This seems pretty simple and it is. A few people have suggested things like this
 
 First, it was placed at the end of the iteration loop rather than the beginning. See the original loop below:
 
-`for(m=0;m<abs(config.numit);m++)
+`
+for(m=0;m<abs(config.numit);m++)
   {
 //if (config.suppression!=0 &&m>0&& m%2==1&&off==0){
 //	Suppression(newblur, blur, barr,nztab,starttab,endtab,isotopepos,dataMZ,lengthmz,isolength,config,0);
@@ -92,6 +93,7 @@ else{
 				off = 0;
 			}
   }
-  }`
+  }
+`
 
 
