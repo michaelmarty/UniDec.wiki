@@ -24,6 +24,7 @@ For more advanced tutorials check out our tutorial videos on:
 * [IsoDec Tutorial 3: Using IsoDec in MetaMorpheus](https://youtu.be/56OZJph48BU?si=V6RS7BZie29j7SfF) 
 * [IsoDec Tutorial 4: Scripting Single Spectra and Key Structures](https://youtu.be/NNVWPniZkmI)
 * [IsoDec Tutorial 5: Scripting LC-MS Data and Multiple Files](https://youtu.be/PtZV-YTp_r4)
+* [New Artifact Suppression Tools](https://youtu.be/B4c6p-j_nXc)
 
 Other videos are coming, so please stay tuned and let us know if you have suggestions for future videos.
 
