@@ -149,3 +149,11 @@ Sanders, J.D.; Owen, O.N.; Tran, B.H., Juetten, K.J.; Marty, M.T. “[UniChromCD
 
 Pavek, J.G.; Bollis, N.E.; Grimes, J.; Shortreed, M.R.; Smith, L.M.; Marty, M.T. “[A Fast Neural Network for Isotopic Charge State Assignment](https://pubs.acs.org/doi/full/10.1021/jacs.5c03162)” J. Am. Chem. Soc. 2025, DOI: 10.1021/jacs.5c03162.
 
+* IsoGen
+
+Pavek, J.G.; Grimes, J.; Frey, B.L.; Wellham, N.V.; Smith, L.M.; Marty, M.T. “[Evaluating a Lightweight Neural Network for Aggregate Isotope Distribution Prediction](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006709/v2)” ChemRxiv: 10.26434/chemrxiv.15006709/v1
+
+* Artifact Suppression
+
+Marty, M.T. “[Revisiting Artifact Suppression in Electrospray Ionization Deconvolution](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009546/v1)” ChemRxiv: 10.26434/chemrxiv.15009546/v1
+
