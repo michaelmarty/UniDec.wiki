@@ -151,7 +151,7 @@ Pavek, J.G.; Bollis, N.E.; Grimes, J.; Shortreed, M.R.; Smith, L.M.; Marty, M.T.
 
 * IsoGen
 
-Pavek, J.G.; Grimes, J.; Frey, B.L.; Wellham, N.V.; Smith, L.M.; Marty, M.T. “[Evaluating a Lightweight Neural Network for Aggregate Isotope Distribution Prediction](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006709/v2)” ChemRxiv: 10.26434/chemrxiv.15006709/v1
+Pavek, J.G.; Grimes, J.; Frey, B.L.; Wellham, N.V.; Smith, L.M.; Marty, M.T. “[Neural Network Prediction of Isotopic Distributions](https://pubs.acs.org/jprobs/article/doi/10.1021/acs.jproteome.6c00685/5448236/Evaluating-a-Lightweight-Neural-Network-for)” J. Proteome Res. 2026 DOI: 10.1021/acs.jproteome.6c00685. [Open Access Link](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15006709/v2)
 
 * Artifact Suppression
 
