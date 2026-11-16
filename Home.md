@@ -155,5 +155,5 @@ Pavek, J.G.; Grimes, J.; Frey, B.L.; Wellham, N.V.; Smith, L.M.; Marty, M.T. “
 
 * Artifact Suppression
 
-Marty, M.T. “[Revisiting Artifact Suppression in Electrospray Ionization Deconvolution](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009546/v1)” ChemRxiv: 10.26434/chemrxiv.15009546/v1
+Marty, M.T. “[Revisiting Artifact Suppression in Electrospray Ionization Deconvolution](https://pubs.acs.org/jamsef/article/doi/10.1021/jasms.6c00407/5470854/Revisiting-Artifact-Suppression-in-Electrospray)” J. Am. Soc. Mass Spectrom. 2026, DOI: 10.1021/jasms.6c00407. [Open Access Link](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009546/v1)
 
